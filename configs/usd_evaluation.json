@@ -1,0 +1,1210 @@
+{
+  "repository": "ebowwa/usd-side-coco-annotations",
+  "revision": "e61907b2767460ff3acaea480f726e30d017fe8e",
+  "images": [
+    {
+      "path": "test/IMG_2197_jpeg_jpg.rf.9142dd615d24f0c9558e940bbe4f4ef0.jpg",
+      "split": "test",
+      "stem": "usd_d1696f7f50aca830a1",
+      "sha256": "f2f982d4793ddd1dd7192039eda06fe2e2da2bd609cb7196702e924f518c1347",
+      "labels": "10 0.297519 0.454108 0.335118 0.538176\n"
+    },
+    {
+      "path": "test/btend-f28_jpg.rf.6e3aea2008ae49c48ab1a098e405a040.jpg",
+      "split": "test",
+      "stem": "usd_749fb8381d6fe59ee7",
+      "sha256": "bd5d56328b40a7cfb9bb6683e48671810c65c6b0a4116a0ecd25df27eefcf2f2",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/5Dollar_127_jpg.rf.2152c0cea28a1ce6493ad85f9831a11b.jpg",
+      "split": "test",
+      "stem": "usd_7c1175fb006bc12104",
+      "sha256": "f437a65c8b26bdc9a69c4c03d1dbeadb9db6f6753037fe070f43782a7fb67a0e",
+      "labels": "10 0.483378 0.237692 0.948138 0.432308\n"
+    },
+    {
+      "path": "test/IMG_2265_jpeg.rf.b3ab229132d2b511fe784c7c1382b11e.jpg",
+      "split": "test",
+      "stem": "usd_ef30a1e464ac397bb0",
+      "sha256": "42ca97599722eab8e3b3f3c67694a835c81f0a7a2d0ca4ea759b9c2e55b77cfc",
+      "labels": "11 0.353694 0.718386 0.446971 0.307142\n"
+    },
+    {
+      "path": "test/btwy-f37_jpg.rf.dfa08251f988741b1d0fe2071d434000.jpg",
+      "split": "test",
+      "stem": "usd_5ad5ace377752e36fb",
+      "sha256": "f5df63a2f8ff033f2dd7372d13ae0c9cb8a269815c4bebe51999df1764edf7d9",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/ftwy-f13_jpg.rf.2a5b3671191310440ef1635bea851155.jpg",
+      "split": "test",
+      "stem": "usd_7283be58787454f98d",
+      "sha256": "9f341e39d3a73319b3ba7668fcc874a546de4cd73b0bd43cfc5379fd299e6f76",
+      "labels": "12 0.500271 0.490051 0.977254 0.885731\n"
+    },
+    {
+      "path": "test/fty-f56_jpg.rf.8c04250c7e9078b1f65486a5d006e9f7.jpg",
+      "split": "test",
+      "stem": "usd_68d60c893b08933f93",
+      "sha256": "4770e05c79587b0acb0f8c4a4f3880fd550db404b270a729a789cf06ed1f57f9",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/IMG_2178_jpeg.rf.573b877f8840fef7704c466a5b3f24da.jpg",
+      "split": "test",
+      "stem": "usd_d3339ab77833713a32",
+      "sha256": "e3cb51ab063dfbf38ee53aa0e04ef096d73a0c61873ad4f257840cbac8d07150",
+      "labels": "9 0.271108 0.368470 0.367613 0.574241\n"
+    },
+    {
+      "path": "test/fod-f29_jpg.rf.a4e7c8aee467268f00c42af50e6487be.jpg",
+      "split": "test",
+      "stem": "usd_b86322532654c2a21b",
+      "sha256": "4b161567ad9925b199d51cf4d11dd1465b434a266f9da74f796f8a7e0735bd22",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/ften-f59_jpg.rf.954acdf41e04d0969dde9ea31340ea87.jpg",
+      "split": "test",
+      "stem": "usd_2da6fc35477c700d43",
+      "sha256": "2ffee7e1898fb5e967d848339797d9b5558f3325ed188a6c06fca5f405cb3d2b",
+      "labels": "11 0.504133 0.493073 0.967218 0.920655\n"
+    },
+    {
+      "path": "test/1Dollar_126_jpg.rf.fd8f04ea7f69c445fae118e4c5199c8b.jpg",
+      "split": "test",
+      "stem": "usd_bf1aaa25d1cba34656",
+      "sha256": "97927eedd703b32e9b6886cbaa5a7ea0f8dbd437cb4487c974af1e3b3d52ac8b",
+      "labels": "9 0.501126 0.259485 0.903153 0.459350\n"
+    },
+    {
+      "path": "test/1Dollar_140_jpg.rf.18fb9b183a39339fc4ba0ea16598b8ee.jpg",
+      "split": "test",
+      "stem": "usd_10ca52f371b442b01b",
+      "sha256": "37d702bc20e3aa0131f33b2937185834ec1cb095aa20b31788784462f0d22999",
+      "labels": "9 0.496484 0.515886 0.933594 0.851171\n"
+    },
+    {
+      "path": "test/bone-f11_jpg.rf.be8a53353be9b80d9f07082d38018b10.jpg",
+      "split": "test",
+      "stem": "usd_dc4bbefc0bb7932921",
+      "sha256": "faf87cc4cb84132f8df436317c57410e1cff651c9d14430d4298fca65a589aae",
+      "labels": "9 0.500000 0.509061 0.971950 0.830421\n"
+    },
+    {
+      "path": "test/btend-f8_jpg.rf.d8a51d3f72eb443b65316d486de8ec65.jpg",
+      "split": "test",
+      "stem": "usd_11fa4e4d08aadcdc12",
+      "sha256": "48024303327ce26e5ce4ac6b5439eb5c6c5b26bb90c71422464dd4687f102020",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/ffive-f14_jpg.rf.80f8ebc2b7e35161df741b5f19484098.jpg",
+      "split": "test",
+      "stem": "usd_54e9ff321bc3503005",
+      "sha256": "43863df23c7f8ec73204fec3c3ade16ac60913e60f96da5fbc9a34eb8755bb19",
+      "labels": "10 0.493477 0.507634 0.949119 0.769720\n"
+    },
+    {
+      "path": "test/ffifty-f11_jpg.rf.8e78118f1583445c2cb1fd227e128991.jpg",
+      "split": "test",
+      "stem": "usd_ef16c53c5851867530",
+      "sha256": "a0f0439c470ac528e5f71b9fff8809aa572fb8743717888edfa16d5bba8cc27e",
+      "labels": "13 0.504566 0.510632 0.990868 0.821138\n"
+    },
+    {
+      "path": "test/btend-f70_jpg.rf.c74a30a6d464d74ed5efde6c5806da52.jpg",
+      "split": "test",
+      "stem": "usd_79709e5fd3a7182d7f",
+      "sha256": "09bfa4299f746ee11dda65a536fa92e934e3bf21b48ee1e9b8cea216ee881cb3",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/fty-f17_jpg.rf.e4a7d5d53326e8c5158e846a516fbb2a.jpg",
+      "split": "test",
+      "stem": "usd_bad51ccaf2c138f26b",
+      "sha256": "382e23af6d2fffe52c10f4bdaba4dfdb0bcf3bc46e8ab7e9997065bd5d223cf0",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/IMG_2249_jpeg.rf.81da5277d247d56bba0bf4ac2634e603.jpg",
+      "split": "test",
+      "stem": "usd_818b513c0ec774f32f",
+      "sha256": "28d353c603abef3f9badd1145b8df83b5e49d6e97cb1f7650ccbc05909efe7cc",
+      "labels": "11 0.352720 0.708983 0.359705 0.560824\n"
+    },
+    {
+      "path": "test/bten-f66_jpg.rf.0edbd303b1dcbd47be7d599242f6f766.jpg",
+      "split": "test",
+      "stem": "usd_eefbbf439a8d599a13",
+      "sha256": "e654babd3e8ccf40db32993b620a302f9b78f50bc9c0adf272698169df92cdea",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    },
+    {
+      "path": "test/IMG_2227_jpeg.rf.20d077b7c81f55e826fe56642559a084.jpg",
+      "split": "test",
+      "stem": "usd_0373a015e9a1e6630f",
+      "sha256": "920fa690492d209e8da0d5f88c93d7d7076f4001d9cc109e716d38b8d7587201",
+      "labels": "13 0.265719 0.781581 0.172808 0.436839\n"
+    },
+    {
+      "path": "test/btwy-f27_jpg.rf.574e6ea79e1dfb7422503e6f9a64f685.jpg",
+      "split": "test",
+      "stem": "usd_9fedd1f3cf8dc97e64",
+      "sha256": "3df5b6e8adb4a3e4b0f08ae3c370d4f64e4f5a02e62ddc8a1b7b01c7933fc01a",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/fty-f61_jpg.rf.d700318de31a84d45c9663dbbd50eac6.jpg",
+      "split": "test",
+      "stem": "usd_5145eeba2024bbbb00",
+      "sha256": "9c81f6331a18fdfd443daf5edc16ff5c9cee9ddcec60b785d98bdfaefd3f1560",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/1Dollar_76_jpg.rf.a26d1a835a145aa77391a6c8a2ce4af2.jpg",
+      "split": "test",
+      "stem": "usd_e8315b1fc425d0a757",
+      "sha256": "1a3ea49a7b5dab2226e4fdd6e7ba6ee5fa00ecc1e23d4fba785dbe832d49d32b",
+      "labels": "9 0.266260 0.484234 0.478320 0.903153\n"
+    },
+    {
+      "path": "test/1Dollar_79_jpg.rf.d5525697cb19e1dacf05397d99cfaa5a.jpg",
+      "split": "test",
+      "stem": "usd_cf7acad4890a735c93",
+      "sha256": "be0f1cd44aa803c152a2242a7312d3320161ff5c623a4b9fe8f90d74e4c5aa96",
+      "labels": "9 0.520057 0.500625 0.862464 0.941250\n"
+    },
+    {
+      "path": "test/IMG_1916_jpg.rf.4d20249eb603436ab8ac0b969bb9d5f1.jpg",
+      "split": "test",
+      "stem": "usd_aeb1bf31c8ed701dbc",
+      "sha256": "b17eb71ad0f4b9be8940825d9663e20b80738e6a061c62389fe1b1b460802431",
+      "labels": "12 0.465443 0.477679 0.512235 0.173115\n"
+    },
+    {
+      "path": "test/bten-f61_jpg.rf.90c20bf3d823fc959fef62b7338983b8.jpg",
+      "split": "test",
+      "stem": "usd_03944ed71a12cc70e1",
+      "sha256": "4c6f7c1af959c46bbfdab9e95110d94ae76020a0eac324155c0696e20c05f9ca",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    },
+    {
+      "path": "test/bfive-f61_jpg.rf.43ea8be98b75dcc5fb6c2978049cef19.jpg",
+      "split": "test",
+      "stem": "usd_83bbb146f09d5099f2",
+      "sha256": "afbdcbb1b34a03c4d2f76718c8c45bf87ccd6b08833259a9ace20cea4bcef02f",
+      "labels": "10 0.510600 0.495603 0.954012 0.780151\n"
+    },
+    {
+      "path": "test/1Dollar_80_jpg.rf.fbf06256323c3f5241188af87cc29a3e.jpg",
+      "split": "test",
+      "stem": "usd_4f9b694eaeb64a4c86",
+      "sha256": "81f2cf78f6f0ab59e2a9fd575877a0cb88cd8e313094ba5b8814ef822e321865",
+      "labels": "9 0.504474 0.476071 0.610738 0.795970\n"
+    },
+    {
+      "path": "test/bone-f3_jpg.rf.86704357bb5973ee301d6b625b093b95.jpg",
+      "split": "test",
+      "stem": "usd_6c30fbd7e9ba181ca0",
+      "sha256": "5e620db58f36f17495253520d9a4cfe4fa83b83654c63ebcbd0122b946832a74",
+      "labels": "9 0.500000 0.509061 0.971950 0.830421\n"
+    },
+    {
+      "path": "test/bod-f45_jpg.rf.783c46cdc7491cc88cfc827df5401759.jpg",
+      "split": "test",
+      "stem": "usd_1c1f1c369fd56c753b",
+      "sha256": "fe58f3a9542649333aebf5ca96a3b059a882bd1bc7020ae0baf99967b8b5c400",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/ftwy-f47_jpg.rf.fe373d7a42d1a28ef96c648f6d17178d.jpg",
+      "split": "test",
+      "stem": "usd_d7410fb04945572547",
+      "sha256": "44ed2f7a284e28e63f5bb40b97440e0619e130a32ded99ccdab7dcc96889fc25",
+      "labels": "12 0.500271 0.490051 0.977254 0.885731\n"
+    },
+    {
+      "path": "test/fone-f36_jpg.rf.1d326d7291630817c04cb8ea6b2a0856.jpg",
+      "split": "test",
+      "stem": "usd_2290488c73bebe30a8",
+      "sha256": "d3f8c82a931274525410783f86f9f82308156d5f8c92cbf4477815421d8e7870",
+      "labels": "9 0.512068 0.465720 0.962166 0.791847\n"
+    },
+    {
+      "path": "test/1Dollar_63_png.rf.8046b860232ddb8b534932e4d1bb372c.jpg",
+      "split": "test",
+      "stem": "usd_dcfafc6a975695f763",
+      "sha256": "849859f30973225654ded46efd85a44bea6b328e3f9070cfe411088e972017a6",
+      "labels": "9 0.502000 0.486679 0.916000 0.952043\n"
+    },
+    {
+      "path": "test/1Dollar_81_JPG.rf.0701aeb30c2b50b29655f139be3a7640.jpg",
+      "split": "test",
+      "stem": "usd_fc6f2669c1872d0194",
+      "sha256": "92b9c2eccf86d7c74c5e13cfd4dbe9ca0faadfeac9b8c5e6614fbefe092e08a3",
+      "labels": "9 0.513314 0.500625 0.943787 0.973750\n"
+    },
+    {
+      "path": "test/bfive-f45_jpg.rf.ae51b952dc0a934c1a0e1acfb668fa04.jpg",
+      "split": "test",
+      "stem": "usd_ebf5f5f51cebc51b41",
+      "sha256": "8e542f8b5f1f0e22a30d6c09167378da4d503b64a4048d6fa9884457f382ee9d",
+      "labels": "10 0.510600 0.495603 0.954012 0.780151\n"
+    },
+    {
+      "path": "test/1Dollar_154_jpg.rf.b6915f59669612b9d5beb9acdb6ab7da.jpg",
+      "split": "test",
+      "stem": "usd_e644591f519b582e9b",
+      "sha256": "ac3f4dcd14bedd4e56863fdf425e83ea719366e662219f65452495232090098d",
+      "labels": "9 0.209887 0.493077 0.401945 0.952308\n"
+    },
+    {
+      "path": "test/IMG_2022_jpg.rf.e52eb97a3a51e0af456a1b05d6644290.jpg",
+      "split": "test",
+      "stem": "usd_a504855ce1db7561a8",
+      "sha256": "646227da4400a1fbe1fa185fb7391cc2d060dec0378ce2d92cc258eb1fdbe281",
+      "labels": "10 0.515377 0.453042 0.883433 0.505952\n"
+    },
+    {
+      "path": "test/btwenty-f37_jpg.rf.789b9be91770a7096fa50303cd69c159.jpg",
+      "split": "test",
+      "stem": "usd_65aef4f8a9d69c6ae3",
+      "sha256": "64464fdb72efe93f2a8e3639d67f979eece5ab0fb23fb6b5319b2161d3d213da",
+      "labels": "12 0.504566 0.537063 0.946510 0.830769\n"
+    },
+    {
+      "path": "test/ftwenty-f37_jpg.rf.c2640721faffbb196f698b92801f62e8.jpg",
+      "split": "test",
+      "stem": "usd_3d4d123d5cb0badb3c",
+      "sha256": "79565679be0d0247013b0e3195c8e072dc158955e6044b24ac25b17d5e46bf3f",
+      "labels": "12 0.503262 0.486395 0.984344 0.866667\n"
+    },
+    {
+      "path": "test/boneh-f46_jpg.rf.15cf20a4a3d7b9d95b2cf407270f2278.jpg",
+      "split": "test",
+      "stem": "usd_878f67471c57e11656",
+      "sha256": "ebd656e4d0db908d458c402d61850dff209d247eeb872d4ff85446e5ef0ac175",
+      "labels": "14 0.502597 0.509206 0.951066 0.876870\n"
+    },
+    {
+      "path": "test/5Dollar_196_jpeg.rf.bd44c209c8bba6a3e6ce0a90a3b0c55b.jpg",
+      "split": "test",
+      "stem": "usd_e003c39a9b10f0b364",
+      "sha256": "a053222e8a1e7a1c1d0503a625ebea7efa32830ef42a26e81273a3e3cad4e6d4",
+      "labels": "10 0.251953 0.495050 0.449219 0.963696\n"
+    },
+    {
+      "path": "test/IMG_2161_jpeg_jpg.rf.4ae163f9386424c18c4745bcab1e2368.jpg",
+      "split": "test",
+      "stem": "usd_ec17320ff0c8ee85e7",
+      "sha256": "62f187d33884e223e08c6875ba6431f2e30ba56489da8e3b060c23cb513ee2d9",
+      "labels": "12 0.335297 0.713604 0.540303 0.355282\n"
+    },
+    {
+      "path": "test/fty-f46_jpg.rf.71be5be71e093b1635bbaec34d46ac98.jpg",
+      "split": "test",
+      "stem": "usd_659861a6eba417b854",
+      "sha256": "f6c97e70f849735d3eea01ba08665c753fabcbe577e76ed72629d70fc9dee3cd",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/boneh-f30_jpg.rf.2e794257375e31c8a4f5e1016c561158.jpg",
+      "split": "test",
+      "stem": "usd_b9885c72eb1d1a7359",
+      "sha256": "aef3bf85e9a47cd649b971d1cb63d27ceaa550e6cb18f7d93efabea517437a6d",
+      "labels": "14 0.502597 0.509206 0.951066 0.876870\n"
+    },
+    {
+      "path": "test/bod-f30_jpg.rf.d203d9557ace2d39d63fc8a8dcb05add.jpg",
+      "split": "test",
+      "stem": "usd_5a0264711b5d0c702f",
+      "sha256": "6ac53982a7879e54021f9002a694f81caee2674bae3db11571a36de9259e6537",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/ffive-f38_jpg.rf.c28e6e86d4de8607691f67d5493b8417.jpg",
+      "split": "test",
+      "stem": "usd_479893f6a161753ca9",
+      "sha256": "43f9613b1926c902e65664065992408daf21943da75371f4c3822ff8a4ba68a0",
+      "labels": "10 0.493477 0.507634 0.949119 0.769720\n"
+    },
+    {
+      "path": "test/bod-f7_jpg.rf.84ec424305dfa1742a3124ac750dc74d.jpg",
+      "split": "test",
+      "stem": "usd_ab93966e57046e9a33",
+      "sha256": "9a8a53eed5dfab445ff6c9bfbd4623871f8b1640a287ff57de79e6a02833294c",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/bod-f38_jpg.rf.5b599aaddd74eebe2f9ce5bb55644253.jpg",
+      "split": "test",
+      "stem": "usd_e6c0abcd942285e160",
+      "sha256": "b84b44326b107c549ac23ee9ce9ab36538850f9d2c39b9cd9f3c33e99aaacea3",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/IMG_1948_jpg.rf.b2bf462507368079992f4e05ade7a172.jpg",
+      "split": "test",
+      "stem": "usd_6e159d31112ec5c088",
+      "sha256": "04eb4e19abe4bef8d7183e728c7b44369ddd647d61b60a546da06c754aa26f07",
+      "labels": "13 0.535880 0.459449 0.723214 0.232391\n"
+    },
+    {
+      "path": "test/IMG_2190_jpeg.rf.4e912b03a902faf235b4f0f4abcd96e3.jpg",
+      "split": "test",
+      "stem": "usd_275753e3b1f178aabe",
+      "sha256": "ace5cd6b338e9deb1ccf70c0a55195a0e69379e80b972c60bae0926510884795",
+      "labels": "10 0.369153 0.856672 0.384139 0.280804\n"
+    },
+    {
+      "path": "test/btend-f15_jpg.rf.3e9e8a4ae790b06982acc4a314c3e039.jpg",
+      "split": "test",
+      "stem": "usd_8cff47b794632b5c64",
+      "sha256": "e3e73f55e991f17344ee70ef5fdc73917990f80e7f91c8eb4448a5663defccd0",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/IMG_2255_jpeg_jpg.rf.6b45e31bb337cf97b710fcf93fa0aa3f.jpg",
+      "split": "test",
+      "stem": "usd_147ed824953d6059be",
+      "sha256": "d486361c66709b4bf0aa316b577907b5557325f6fd664a419af087215bb28236",
+      "labels": "11 0.214435 0.590592 0.299901 0.459457\n"
+    },
+    {
+      "path": "test/bfifty-f19_jpg.rf.401d8217e17ebb899715fe4f614af5bc.jpg",
+      "split": "test",
+      "stem": "usd_97dfd76175a3d3c2fc",
+      "sha256": "4659accf8e6a58be4f944f76896a1d94f9406cd82aa70ca9c5c3558fd41deabc",
+      "labels": "13 0.505219 0.515479 0.953033 0.904248\n"
+    },
+    {
+      "path": "test/5Dollar_123_jpg.rf.d3716f5dba5979517cb3c31947b5ec6c.jpg",
+      "split": "test",
+      "stem": "usd_afe919b0b23b3f5f0d",
+      "sha256": "48326bbd1546969b5a7cd6b5a8fdc8c841da7b5bbed055209eec144986e501dd",
+      "labels": "10 0.506071 0.495833 0.977857 0.921667\n"
+    },
+    {
+      "path": "test/fty-f69_jpg.rf.ca33ac7df621bf62a1919abbd5943d8c.jpg",
+      "split": "test",
+      "stem": "usd_f09679590e71995ec1",
+      "sha256": "88e9cd473b8b5fbebeae761f6f5ebc12036ee3093c0d7b58bdbaa806150da08a",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/bfive-f65_jpg.rf.eab07b089a593e072a30f583cb52d289.jpg",
+      "split": "test",
+      "stem": "usd_be4f35a65ee60182a7",
+      "sha256": "6a84163100aafc18d632aa7f8ceef8b8eb9756989a85fa9e76db874a12a773b9",
+      "labels": "10 0.510600 0.495603 0.954012 0.780151\n"
+    },
+    {
+      "path": "test/btwy-f3_jpg.rf.8be3fd5479c84dc03167110e3646c8b1.jpg",
+      "split": "test",
+      "stem": "usd_0e41f130a168cf9a19",
+      "sha256": "ac0524de069e05479280459fa524e1cd7e6687f96249f7264bc1ca80ca8b555f",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/ffifty-f31_jpg.rf.2801bfc5a662abc56937281b41404f90.jpg",
+      "split": "test",
+      "stem": "usd_29cb263fb8ffbf70cc",
+      "sha256": "f5315b18b933dc14675ed121c5d467659439dd89c50e8f513d84c5b452a9709a",
+      "labels": "13 0.504566 0.510632 0.990868 0.821138\n"
+    },
+    {
+      "path": "test/bod-f2_jpg.rf.de101dfc57302af0297a8a15ef805f24.jpg",
+      "split": "test",
+      "stem": "usd_d3835c4fe1bd66ac34",
+      "sha256": "5f78f5db484ac3aa0aaff8c8fdd405728d94ce3239bf581b18eca78d3bff3001",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/bfive-f20_jpg.rf.ee94fb47c7536910a3026dd5f8ac00c7.jpg",
+      "split": "test",
+      "stem": "usd_f8ed89684868271ec7",
+      "sha256": "f215feca197c3993c920ec84545506b538d5904950420d7ecb53464907564c29",
+      "labels": "10 0.510600 0.495603 0.954012 0.780151\n"
+    },
+    {
+      "path": "test/IMG_1949_jpg.rf.aa480a89214605915ccd6b9dd7401fbc.jpg",
+      "split": "test",
+      "stem": "usd_55888f4c3722775658",
+      "sha256": "1ed70961bbe242b824eb1dd751f4e68c8796002e21d812dbe863e2ae85904138",
+      "labels": "13 0.520668 0.483755 0.573082 0.190228\n"
+    },
+    {
+      "path": "test/fty-f47_jpg.rf.3027ef28c8e42a46c7bbc337d7b61953.jpg",
+      "split": "test",
+      "stem": "usd_35234c1cc40ce61ac1",
+      "sha256": "b67a6648fafbf18abadacf739fbbbae9e330a1fb72050ecb3599bdbf909c4766",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/bty-f32_jpg.rf.bf8f2ea5e221bc8f4650faa8429394a0.jpg",
+      "split": "test",
+      "stem": "usd_4c4fbbb5a12a3fa69b",
+      "sha256": "c9eb4ed1e95660860937a6acacf6484691975288fa0e1fb9da9760503970e0ae",
+      "labels": "13 0.512601 0.484057 0.947245 0.828358\n"
+    },
+    {
+      "path": "test/IMG_2321_jpeg_jpg.rf.a1d0301b4db5e149c61eb7dc77bc6791.jpg",
+      "split": "test",
+      "stem": "usd_eb21d87e132e051321",
+      "sha256": "bb841a84e87182265fdf316563a73c4bc46b2e0d085287ad0fd582fa3b611238",
+      "labels": "9 0.371476 0.560447 0.562396 0.487461\n"
+    },
+    {
+      "path": "test/boneh-f32_jpg.rf.cb7a9ac9100afb19e05331f4ea5928ac.jpg",
+      "split": "test",
+      "stem": "usd_7bf3713590328f36b2",
+      "sha256": "6207ac7969b9616139a270b2c1cf4efcd6748458575a4e270426ce21050999cf",
+      "labels": "14 0.502597 0.509206 0.951066 0.876870\n"
+    },
+    {
+      "path": "test/bfifty-f21_jpg.rf.5f6c63d48b754bc9e10e7f2c54c658f1.jpg",
+      "split": "test",
+      "stem": "usd_d07d2a3c55b475ac49",
+      "sha256": "332b6c0215d62aca94c022da06449a6a6fa4c9e813fa33a9cc69ad33158138b4",
+      "labels": "13 0.505219 0.515479 0.953033 0.904248\n"
+    },
+    {
+      "path": "test/5Dollar_2_jpg.rf.73fbc861de3c135f52351011d9e87a7e.jpg",
+      "split": "test",
+      "stem": "usd_4aafb3464f70989e23",
+      "sha256": "53a6981ee9d279621bf94edb76f0556891af86bca021af0ffeaf8fdc9b2edffa",
+      "labels": "10 0.503192 0.532510 0.937836 0.300403\n"
+    },
+    {
+      "path": "test/1Dollar_113_png.rf.2effd9e6f38ee8364bbd640f37bdf0bc.jpg",
+      "split": "test",
+      "stem": "usd_35165acb987adbcfda",
+      "sha256": "7ace53160d88bb169d89de5df299adc27a5c8b52a9f0586eba76d8de85544b75",
+      "labels": "9 0.508881 0.506000 0.936057 0.892000\n"
+    },
+    {
+      "path": "test/1Dollar_37_jpg.rf.fb15712111509af73d6ceb6d24f75d8a.jpg",
+      "split": "test",
+      "stem": "usd_250a13d0447d92e2fc",
+      "sha256": "aa1cab6dc8aa19a7334d9a55c45ff59e3ac825724032cca305b93bfdb0905e91",
+      "labels": "9 0.496000 0.513636 0.924000 0.845455\n"
+    },
+    {
+      "path": "test/ftwy-f18_jpg.rf.737b42063db3380b49c7d92549908cec.jpg",
+      "split": "test",
+      "stem": "usd_971aeacf140eb37de4",
+      "sha256": "f72b4c35598366a757d51a1beebcc2e627942d26c989774d6941110d8bf97d3f",
+      "labels": "12 0.500271 0.490051 0.977254 0.885731\n"
+    },
+    {
+      "path": "test/btwy-f58_jpg.rf.fbbf6fb6b11c6fac798e46d714a9c31d.jpg",
+      "split": "test",
+      "stem": "usd_efc735b0a5a449a184",
+      "sha256": "b402a847f00d623d6d529625a1cba5797c4abba49ba29998f8046cbf7a7a5337",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/btend-f34_jpg.rf.8ee7ff99841acf0e5383cb43fc2e65ea.jpg",
+      "split": "test",
+      "stem": "usd_a9d1517a0553bf28b9",
+      "sha256": "ced7e574500649bcd59a35738ef96fea5ed12f995b0148457a1801356c1094a7",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/IMG_2324_jpeg.rf.199356f4261c208f14c2ab186748e3f1.jpg",
+      "split": "test",
+      "stem": "usd_59099c94ef21653a0a",
+      "sha256": "46cd160e3b3c5892cf4b774caa5609314b970d4534bff8b115c3345051adda85",
+      "labels": "13 0.328028 0.684028 0.507743 0.631944\n"
+    },
+    {
+      "path": "test/ftwenty-f22_jpg.rf.b3684f8b858f4627e544f44187f747ce.jpg",
+      "split": "test",
+      "stem": "usd_7833b0422f8e80b6bf",
+      "sha256": "3085f530a6fb84b16f6ea0989a7a45215c546f9e224f822ddd4845077f015b28",
+      "labels": "12 0.503262 0.486395 0.984344 0.866667\n"
+    },
+    {
+      "path": "test/ffifty-f34_jpg.rf.37b8feba028c9df0cacb2a8f456877e1.jpg",
+      "split": "test",
+      "stem": "usd_a34524bea5e89cc1a5",
+      "sha256": "f1eb1598e51aa99bda261c1fe40b4da00b9d06ba44989faee70d78008f7b8a9f",
+      "labels": "13 0.504566 0.510632 0.990868 0.821138\n"
+    },
+    {
+      "path": "test/bten-f23_jpg.rf.f3322a60923978f87048cf00e809fc17.jpg",
+      "split": "test",
+      "stem": "usd_49ab44e8b318f459b4",
+      "sha256": "ffad5bf6ef4337eed0f18693db05232c481034a6a38ab7ae0c4085ec89a97d43",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    },
+    {
+      "path": "test/IMG_2284_jpeg_jpg.rf.605cea7b9bb6e37187d0d856c4c4ce24.jpg",
+      "split": "test",
+      "stem": "usd_ad0e6fbe327d368073",
+      "sha256": "90918babc9096f27f071915bb8295ec1aef9fc81e5b3c13232885423e4d7f927",
+      "labels": "13 0.255062 0.751949 0.510124 0.457272\n"
+    },
+    {
+      "path": "test/IMG_2028_jpg.rf.aacebcceee6790c4bbe07a763d9d0c97.jpg",
+      "split": "test",
+      "stem": "usd_7c6e116eb3a5a7c2e0",
+      "sha256": "0f60a2a814c48b97f7973601aa4e9bfa42a38a90aab6ca4d988a2377dc6bf223",
+      "labels": "10 0.484747 0.453869 0.926835 0.561177\n"
+    },
+    {
+      "path": "test/ffifty-f66_jpg.rf.4c846eff63ab2a2ea22202e03b7767d8.jpg",
+      "split": "test",
+      "stem": "usd_3959653674cf1ce97b",
+      "sha256": "63e2b60b677014588c91f39e3d0e5df32e7caa9ae15aa5fc4c4c402dbd9a633e",
+      "labels": "13 0.504566 0.510632 0.990868 0.821138\n"
+    },
+    {
+      "path": "test/IMG_1964_jpg.rf.39159a053ef7dd0a16db958b29ac893b.jpg",
+      "split": "test",
+      "stem": "usd_e6ddac054bd4526652",
+      "sha256": "aa5bfae4daeb56a0e72d295b689f22e58f2d92bf9d51f6c94b8a626239317c7f",
+      "labels": "13 0.466766 0.539435 0.273479 0.471726\n"
+    },
+    {
+      "path": "test/btend-f62_jpg.rf.a6e730ec9a3bc05d64a13bc6c08b5b47.jpg",
+      "split": "test",
+      "stem": "usd_ac6aac1a318cf9f249",
+      "sha256": "15f6422004d6d9b198f3e9193a6b7490e788630d6f3dd7fcabdacad0f4676ec1",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/bten-f24_jpg.rf.792adff584ac21edc593d6fcbe744b66.jpg",
+      "split": "test",
+      "stem": "usd_9ba229924ac1fffaf4",
+      "sha256": "35dd62fb5ee882529939159c4037bc895909bda5fcc6a4e7b8d63493db15fabd",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    },
+    {
+      "path": "test/fone-f35_jpg.rf.04ab12c94b0565686d6c086830fd59e8.jpg",
+      "split": "test",
+      "stem": "usd_ae314bf172016ebdc3",
+      "sha256": "f35ed98652c8548368fe5d24a142d2fc8d5fac2e914b7592df4c3934db328f34",
+      "labels": "9 0.512068 0.465720 0.962166 0.791847\n"
+    },
+    {
+      "path": "test/1Dollar_44_jpg.rf.d1e8a41f851af4987f8b8d98562c1499.jpg",
+      "split": "test",
+      "stem": "usd_745c008ea8ee7afd58",
+      "sha256": "806c14860faf0762f0e80385feaf2d1d5c894c3a0708deed1843b9f50869b9cc",
+      "labels": "9 0.497070 0.488399 0.931641 0.916473\n"
+    },
+    {
+      "path": "test/boneh-f52_jpg.rf.7630682d08e1087aa4f44486cda90c89.jpg",
+      "split": "test",
+      "stem": "usd_e0f1d489f65f3f8c30",
+      "sha256": "c327d4927610b7c8c10b150e33cf8726337445fd5495297bcaf5cd000d54f57e",
+      "labels": "14 0.502597 0.509206 0.951066 0.876870\n"
+    },
+    {
+      "path": "test/btwy-f6_jpg.rf.a4f3beea9310076ad529ab368e8924ab.jpg",
+      "split": "test",
+      "stem": "usd_725a20087d1a601399",
+      "sha256": "aa62ebdb5dfb3d2b034236ebfffecbd28ae4eb9073d8b908ccf83bcafb995d71",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/IMG_2274_jpeg.rf.52098306feb07b1501852fa1bbe44972.jpg",
+      "split": "test",
+      "stem": "usd_2de3f3c3e320a40981",
+      "sha256": "52f122b647601a8d6043ee35f7a5d0a48b0ad7ad6e35e62cd2a0fb420b8c44c9",
+      "labels": "11 0.318225 0.826554 0.272363 0.346892\n"
+    },
+    {
+      "path": "test/5Dollar_165_JPG.rf.92aabe04c92e7acf7076fd8db5d286e4.jpg",
+      "split": "test",
+      "stem": "usd_305ceedc75534ccfe7",
+      "sha256": "64390501b6584b0e46957e8522b86fb2a8fa631e0489862623dd6e204d3101d7",
+      "labels": "10 0.570809 0.505456 0.344990 0.971230\n"
+    },
+    {
+      "path": "test/ffive-f5_jpg.rf.fbf458648675224d9c5940003431b7e4.jpg",
+      "split": "test",
+      "stem": "usd_dde6fe5db18fa39044",
+      "sha256": "350761e17021cb9450b609b83c216d5c072078c362c0048f0cd37be7738906ce",
+      "labels": "10 0.493477 0.507634 0.949119 0.769720\n"
+    },
+    {
+      "path": "test/fod-f52_jpg.rf.d6294fb0b05d8c94a84b33c8532ad785.jpg",
+      "split": "test",
+      "stem": "usd_0ad865d282b09991b3",
+      "sha256": "14082d2fdc4f5d7440258b2993c9afd388d89a534dea3e74b70cd8675fa6dd42",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/fod-f24_jpg.rf.1dd41ffeeb74a38abe2d698a6c8de3d3.jpg",
+      "split": "test",
+      "stem": "usd_78381e1028006e6fb5",
+      "sha256": "5a4d01b5f693a8d8904fa428cb00dd21a0ecd488ba7c822cbd124e5880403a9e",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/IMG_2205_jpeg.rf.481ab2b55a410c520b166a2f63ec91f5.jpg",
+      "split": "test",
+      "stem": "usd_900fe5b74da517e14c",
+      "sha256": "36e527ccf4bf644572a993f4bb6a2f6b20cf504e3bcec51bbdcb50299fd66008",
+      "labels": "12 0.535544 0.758433 0.193608 0.483135\n"
+    },
+    {
+      "path": "test/bfifty-f51_jpg.rf.718319e582232cbdd37677db2bae142a.jpg",
+      "split": "test",
+      "stem": "usd_9ac73d50c0f3ce09be",
+      "sha256": "033c34d3201a2d05f40e4c58899936c3f98431500f217e59d9625958d032db9b",
+      "labels": "13 0.505219 0.515479 0.953033 0.904248\n"
+    },
+    {
+      "path": "test/IMG_2029_jpg.rf.fcf9e4c3ace980ff3baa986290408b75.jpg",
+      "split": "test",
+      "stem": "usd_268dbb2a54e4010bc7",
+      "sha256": "d26122d2abd6ca0a34f49c0e608de34452c7ba4a42ee69fff7382f9e8154824d",
+      "labels": "10 0.466890 0.503142 0.736359 0.426918\n"
+    },
+    {
+      "path": "test/IMG_1996_jpg.rf.43358d57989b5d1d2393849123716d99.jpg",
+      "split": "test",
+      "stem": "usd_de6bb39b7cc83e8e95",
+      "sha256": "ea68189cee1e194ec95c967d26ab9824436cb2236743f56f88faaad42f357c27",
+      "labels": "11 0.486731 0.477679 0.808284 0.473214\n"
+    },
+    {
+      "path": "test/bty-f16_jpg.rf.4bfff86428b229f09d74d7afb6cfa1fc.jpg",
+      "split": "test",
+      "stem": "usd_266d4e079473c39e4c",
+      "sha256": "c052931e3ec89a5842af42b545f24d9b864d05b2ef80a946e4a1a075160d0550",
+      "labels": "13 0.512601 0.484057 0.947245 0.828358\n"
+    },
+    {
+      "path": "test/IMG_2081_jpg.rf.9c9404f860f091bb17fab8676c53adc9.jpg",
+      "split": "test",
+      "stem": "usd_b3b9c3eae19877c434",
+      "sha256": "85cf5c4c9dfd5e411f67b31a3240aab3e42abe540f69d5a5be8e9948937eff8d",
+      "labels": "12 0.397983 0.501116 0.236442 0.408482\n"
+    },
+    {
+      "path": "test/IMG_1909_jpg.rf.77cfa593f819aba1c35c96f046caee81.jpg",
+      "split": "test",
+      "stem": "usd_022f63a24e4d27dac1",
+      "sha256": "abf4a05e79c37232cbab8f7d19413247953689d496526f897c86f8753f5a1134",
+      "labels": "12 0.490741 0.482763 0.668651 0.214534\n"
+    },
+    {
+      "path": "test/bfive-f16_jpg.rf.0c24563aaa9c85c16a23a492f561fe2b.jpg",
+      "split": "test",
+      "stem": "usd_8af8f89a736a54600c",
+      "sha256": "48b44aa65d7ef70d3b04146c2c249353054b27ab545378efb46202681557197c",
+      "labels": "10 0.510600 0.495603 0.954012 0.780151\n"
+    },
+    {
+      "path": "test/fty-f16_jpg.rf.139617d7e1571481a9bef32d61f6dad6.jpg",
+      "split": "test",
+      "stem": "usd_a26b66e0515847fca8",
+      "sha256": "0673ef94400a642fc579449953b5bdf905ea2370104b7b575ae6629f99018fc1",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "test/IMG_1931_jpg.rf.7d1b9a62513afca0d95a07436595f373.jpg",
+      "split": "test",
+      "stem": "usd_0c9121d2b8017a25a9",
+      "sha256": "5c509d20e365d2d8974d977e437b59a19f991e462d989496ff6fa870eb80dfe9",
+      "labels": "12 0.484954 0.517113 0.598876 0.193452\n"
+    },
+    {
+      "path": "test/1Dollar_85_jpg.rf.1f058bcc1c44eeb2b4a0a4a3fa508eaf.jpg",
+      "split": "test",
+      "stem": "usd_f55e017935b865b3cc",
+      "sha256": "53db4c9b1668185c847f6dd3adf33d7972385214989c27ab2fa62e8c1712dfc9",
+      "labels": "9 0.506000 0.498000 0.548000 0.904000\n"
+    },
+    {
+      "path": "test/IMG_1911_jpg.rf.db1cf29d9e19b8f0c06b8e314dbd04b3.jpg",
+      "split": "test",
+      "stem": "usd_6048c8fb7ce5aa0835",
+      "sha256": "75c1584dbf5a639955f48a8e98c7cf857945a2bedce925127579cd64f1f40cc1",
+      "labels": "12 0.493386 0.473834 0.502646 0.850446\n"
+    },
+    {
+      "path": "test/ffive-f18_jpg.rf.65e0ab1d55f0209405fde319b8509096.jpg",
+      "split": "test",
+      "stem": "usd_1b8c548b27787b56ae",
+      "sha256": "2143b514a85eec74564287445dd196f1eb2c9050a7eb1c9a4d93fb19376fbcc5",
+      "labels": "10 0.511905 0.496367 0.957837 0.937954\n"
+    },
+    {
+      "path": "test/5Dollar_180_jpg.rf.5989a6ba80fb68cd6404b4ccd444be41.jpg",
+      "split": "test",
+      "stem": "usd_b5b7e7bd18a427b2ad",
+      "sha256": "7fad614fdecdf69360d2dab1d461673f1d654bcc93511e1065163e0e7dad47eb",
+      "labels": "10 0.514228 0.500909 0.857724 0.932727\n"
+    },
+    {
+      "path": "test/btwy-f70_jpg.rf.b143adc58a3527c7094dd2b713d5a9cc.jpg",
+      "split": "test",
+      "stem": "usd_d08aac9b0b2167b463",
+      "sha256": "59e59f48433864b94efe4241035987f870f0507f44f16bba9db38476eec117ac",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/fod-f39_jpg.rf.9dab7cf92bf41d1416094b446e869786.jpg",
+      "split": "test",
+      "stem": "usd_7f570ebf9e94e68217",
+      "sha256": "96dd8bdf479d674757b3bd515f0cc62fdb165d5a489912ae803596357aa3a58d",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/IMG_2009_jpg.rf.ebb1c3ad0255a3ad89964284a14bb2af.jpg",
+      "split": "test",
+      "stem": "usd_b2cccdd62cde9a0322",
+      "sha256": "6c99373cdeff23a97c06401a1893aa83370cc7c3628fe4bea2bb05c0fc64a085",
+      "labels": "10 0.519345 0.309028 0.750000 0.428241\n"
+    },
+    {
+      "path": "test/bten-f41_jpg.rf.8acf10054ad15066039fb9f253664253.jpg",
+      "split": "test",
+      "stem": "usd_0c143756f1b4ff1b9b",
+      "sha256": "bd21eb16d45073d0d3c4a8005d149840d305a1d6341145930dee7e6f55d6fab0",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    },
+    {
+      "path": "test/btwenty-f42_jpg.rf.c7b40e757b3bc2445e87eea4194f68a0.jpg",
+      "split": "test",
+      "stem": "usd_b37fa40f8ed3b2cc3e",
+      "sha256": "fa57bd9fa0e4afd7fda8476ce7c204bb5c6a736c7d7ed9b153c19da3b7dde297",
+      "labels": "12 0.504566 0.537063 0.946510 0.830769\n"
+    },
+    {
+      "path": "test/f-f67_jpg.rf.432f18cfd239138bea107c80a9634977.jpg",
+      "split": "test",
+      "stem": "usd_a0a305e5f8e58e2a3c",
+      "sha256": "46dc54c72612812ede26547c6ef989e9ac1331fc18c2b755d0a0f8b0ef14a05d",
+      "labels": "9 0.491986 0.473361 0.969516 0.924863\n"
+    },
+    {
+      "path": "test/1Dollar_96_jpg.rf.6f9d60c947a680c60e26e7bdbe866f72.jpg",
+      "split": "test",
+      "stem": "usd_43b0b1957881b9ebe2",
+      "sha256": "da35d7ecca0cd009f264f97ec3fc3834044b7851d3d8034258143826ffca4007",
+      "labels": "9 0.673500 0.494667 0.349000 0.984000\n"
+    },
+    {
+      "path": "test/IMG_2283_jpeg.rf.90c216bf8c6ed73017a18189506d0387.jpg",
+      "split": "test",
+      "stem": "usd_9826b1afa707a37d35",
+      "sha256": "752063fb0410a9adc51bdd8654867f00dae9d99f1c9e2828d2fd01df6d545731",
+      "labels": "13 0.237382 0.853836 0.420696 0.292328\n"
+    },
+    {
+      "path": "test/ften-f53_jpg.rf.2e6cb1e45c9ec18f3e36dd45e71ab4d8.jpg",
+      "split": "test",
+      "stem": "usd_bf9a54c44fa1fc9397",
+      "sha256": "56980a4106fa007696ace9749c0ca5801aa6374c0943de3adc379cede21edcf5",
+      "labels": "11 0.504133 0.493073 0.967218 0.920655\n"
+    },
+    {
+      "path": "test/ftend-f25_jpg.rf.7ea8cc2c6b3432435c8eb08791c7cf36.jpg",
+      "split": "test",
+      "stem": "usd_e463c213cf19952edc",
+      "sha256": "8a78e0bff3394dcf801035db57e3bd7131b11cb6f475905876c949a6b3c887d6",
+      "labels": "11 0.490868 0.488356 0.960861 0.883557\n"
+    },
+    {
+      "path": "test/IMG_2050_jpg.rf.d37a266370ff8d3fb7d0998a8ac0e2ee.jpg",
+      "split": "test",
+      "stem": "usd_9d339fa45ceb8f6a81",
+      "sha256": "c6a2f7ccaf537964cf53c3f71a3be407066c64fe0f4fad7bed8985be02461f08",
+      "labels": "9 0.487971 0.490906 0.692708 0.394511\n"
+    },
+    {
+      "path": "test/5Dollar_89_jpg.rf.49f4271cd384f79e6552ea91eb6d3e9c.jpg",
+      "split": "test",
+      "stem": "usd_e30e1827a4748785a8",
+      "sha256": "38a30c0bc28c42a82b0975f158a9667042aec6dd935835cc9f61aa7b28d6ae34",
+      "labels": "10 0.576258 0.487308 0.784591 0.957692\n"
+    },
+    {
+      "path": "test/f-f43_jpg.rf.751aafad876704fa2b32f9c8d509f24d.jpg",
+      "split": "test",
+      "stem": "usd_42a0e569930fdd71bc",
+      "sha256": "66a2256b77600acec948b96b592f374d873f9c852448daf7651111bb2e871255",
+      "labels": "9 0.491986 0.473361 0.969516 0.924863\n"
+    },
+    {
+      "path": "test/IMG_1935_jpg.rf.20e0e80227df56adda6d9f9563976817.jpg",
+      "split": "test",
+      "stem": "usd_26fdba9b641054fde4",
+      "sha256": "fa62517b28cb2f8c71323e485307c6f65c543d9c2d6e6c96e70a2a60116d83d7",
+      "labels": "12 0.500992 0.486235 0.946429 0.309276\n"
+    },
+    {
+      "path": "test/ffive-f74_jpg.rf.63e7fe0b1ecf92dbe467874a8ad0b493.jpg",
+      "split": "test",
+      "stem": "usd_c97f0398c9d7909a28",
+      "sha256": "04a662a8c47aa2a7dcecd19d8ac71f80d1d9731859821f07a6548babab157d46",
+      "labels": "10 0.511905 0.496367 0.957837 0.937954\n"
+    },
+    {
+      "path": "test/ften-f43_jpg.rf.66872935f1f1753f43fcbcb4f51d6131.jpg",
+      "split": "test",
+      "stem": "usd_e102547416816729aa",
+      "sha256": "d0c53c664d3d69688e18c3533ea34cc49e20143f13fc75f6435d75aa49dd63a5",
+      "labels": "11 0.504133 0.493073 0.967218 0.920655\n"
+    },
+    {
+      "path": "test/ften-f54_jpg.rf.10c0ab8a6c9f2a37020e14e9eea4f655.jpg",
+      "split": "test",
+      "stem": "usd_2a5900c1f3e7bd7889",
+      "sha256": "beb6919d22a41f83079a294b9b1edb24a92b4c6f7cadefa247ec300782e22f17",
+      "labels": "11 0.504133 0.493073 0.967218 0.920655\n"
+    },
+    {
+      "path": "test/boneh-f74_jpg.rf.9824724e6cc907a086d0fa7108ad44a6.jpg",
+      "split": "test",
+      "stem": "usd_45551553d47db11d8d",
+      "sha256": "1cc72efa484698fe28f35765e3e654e8199cb317cf119ffd015ff613c2f98549",
+      "labels": "14 0.502597 0.509206 0.951066 0.876870\n"
+    },
+    {
+      "path": "test/b-f54_jpg.rf.941846dbc9c372fffcd3df571fabf215.jpg",
+      "split": "test",
+      "stem": "usd_78704e7c23e063fbf0",
+      "sha256": "33b5e6f7ef8008a5de213a1844a56126c362beb578aab8050890251716593617",
+      "labels": "9 0.497793 0.475618 0.962169 0.856307\n"
+    },
+    {
+      "path": "test/fod-f26_jpg.rf.c3f6521120e0a536a54674fabe86d860.jpg",
+      "split": "test",
+      "stem": "usd_0c3609d62288d4ce15",
+      "sha256": "05bc0e387963aeb55be97e2b9cddfaea254f4f1b828bb3b870a3927012e2a0e3",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/ften-f75_jpg.rf.c02e9e33776c1d044dfe16146899aec0.jpg",
+      "split": "test",
+      "stem": "usd_cfa2d6303be9a72a71",
+      "sha256": "19b587c37cf9a14eff60d4298d2caabae1c9a8a79c756e221306f1df57e62268",
+      "labels": "11 0.504133 0.493073 0.967218 0.920655\n"
+    },
+    {
+      "path": "test/btwy-f43_jpg.rf.83ade05f5543a100c3426a0bbda79530.jpg",
+      "split": "test",
+      "stem": "usd_bed13cd200d0b7bbf2",
+      "sha256": "ba4d2489080d1defbd7a9d1cef6c05a07cff68c82f0e90b206248fa9071d1251",
+      "labels": "12 0.500000 0.504826 1.000000 0.938874\n"
+    },
+    {
+      "path": "test/ffive-f69_jpg.rf.90445ccdff362854a4de94528c86189d.jpg",
+      "split": "test",
+      "stem": "usd_947ec74bbc317278de",
+      "sha256": "dd8c381cc8ffa036d607a25c47b93e8e6b5b78813d2df60d30baca29e8221cb6",
+      "labels": "10 0.511905 0.496367 0.957837 0.937954\n"
+    },
+    {
+      "path": "test/IMG_2055_jpg.rf.69fc1084f502b2e7fe67f2c31fe14bec.jpg",
+      "split": "test",
+      "stem": "usd_d28571f8538f978892",
+      "sha256": "47d13b89cbd652ab7948525a0328b8fa1a85b057f8f678980fd2712f959a9381",
+      "labels": "12 0.196181 0.370370 0.198413 0.569444\n9 0.855779 0.375496 0.199653 0.568452\n10 0.418651 0.379134 0.187004 0.549272\n11 0.638021 0.386243 0.186260 0.546296\n13 0.444196 0.813823 0.422619 0.242063\n"
+    },
+    {
+      "path": "test/1Dollar_135_jpg.rf.2e2dd9ecf8bd7b4e1335819ef9528b80.jpg",
+      "split": "test",
+      "stem": "usd_6e59c1fac65a92009c",
+      "sha256": "5b2ba8dd63a174f997186614127b23ac38118140e22734ecee75c5cd67e68df0",
+      "labels": "9 0.493000 0.485333 0.946000 0.565333\n"
+    },
+    {
+      "path": "test/IMG_2266_jpeg_jpg.rf.16dbbbfc50070bdcc18590f9b467f689.jpg",
+      "split": "test",
+      "stem": "usd_948ed9f5860a16ca38",
+      "sha256": "b6431c7f558f1a19de51fe51fd0f5555919f66fad8e0a53659565bef2127e152",
+      "labels": "11 0.462781 0.436282 0.545271 0.204409\n"
+    },
+    {
+      "path": "test/btend-f29_jpg.rf.58e7197f0f5fa76ad8345638cca4457e.jpg",
+      "split": "test",
+      "stem": "usd_0fbd8eed75cc56ebec",
+      "sha256": "b4c7db52c288ea0406720fa28b9fa70959d52fd19d4ecd5d9ef80c86468eb1d8",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "test/IMG_1920_jpg.rf.0f9c9229b7048a2d90329df5091b33d7.jpg",
+      "split": "test",
+      "stem": "usd_d02b9775c254688ecd",
+      "sha256": "d5dd84df3ff641cc415785aaeff9aa740bccb13991ed2edaba07026611e3b6b9",
+      "labels": "12 0.494213 0.512401 0.405754 0.699901\n"
+    },
+    {
+      "path": "test/bod-f55_jpg.rf.b078c541e518ae08e1338a3fdad96c19.jpg",
+      "split": "test",
+      "stem": "usd_453ce24e01c37a3eed",
+      "sha256": "818df42f0fac76f708fabacace044a8b87337d790a93548d521ee68788cb31f5",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "test/IMG_2236_jpeg.rf.cc8d7d954fb275af2042a3aea67a45c3.jpg",
+      "split": "test",
+      "stem": "usd_4988da7028c05c47f0",
+      "sha256": "4c8bb5c21c4d7f17333dc6d24aae8bffd0f826346a43e3ce211e9ee3c32951cc",
+      "labels": "13 0.318129 0.705946 0.599551 0.380146\n"
+    },
+    {
+      "path": "test/fod-f57_jpg.rf.acb7cc2a812b01ede383b8dd48cf3551.jpg",
+      "split": "test",
+      "stem": "usd_a01d17c298fce7d323",
+      "sha256": "a68970ac7d7175829fed8fb82d89d3089c100163ecb0a7df4d433ea66c02e44c",
+      "labels": "14 0.498942 0.495259 0.952923 0.858896\n"
+    },
+    {
+      "path": "test/IMG_1901_jpg.rf.29fa5e2cca1cf17a48f72afbd0d27504.jpg",
+      "split": "test",
+      "stem": "usd_4bfd61e19b48f094a4",
+      "sha256": "4c4be6b256af4edc9aee2bb2795d093e805dd70cb433b32b4a1f9655929e07e0",
+      "labels": "12 0.480489 0.526538 0.412698 0.689980\n"
+    },
+    {
+      "path": "test/1Dollar_199_jpg.rf.79882dfce05f2114f79a33c26cb9b1f0.jpg",
+      "split": "test",
+      "stem": "usd_207221e6d6471dd000",
+      "sha256": "64c1d33a461d34575acb3a4328926d392a2a075b5f7d00255b0aef285daaf5f2",
+      "labels": "9 0.564566 0.522955 0.500000 0.920139\n"
+    },
+    {
+      "path": "valid/f-f7_jpg.rf.62b4a1e45792e2b5c553062d922af587.jpg",
+      "split": "val",
+      "stem": "usd_dcd9354d9168daa9a6",
+      "sha256": "aa00433e6308780b923e59a72cafa49eb52fd24a3dec01fbcdb1a6db586079ba",
+      "labels": "9 0.491986 0.473361 0.969516 0.924863\n"
+    },
+    {
+      "path": "valid/ffifty-f71_jpg.rf.2dcb4a2c6752eec919d4a92405785bee.jpg",
+      "split": "val",
+      "stem": "usd_8d7d4afb2a3d1d1c5c",
+      "sha256": "2d539ecfd4c3c577a131b5bba1287051e7559f7f367f97064e099eabf1a00228",
+      "labels": "13 0.504566 0.510632 0.990868 0.821138\n"
+    },
+    {
+      "path": "valid/5Dollar_66_jpg.rf.32e335fea530899599784649fcfe42a0.jpg",
+      "split": "val",
+      "stem": "usd_661898004f65781996",
+      "sha256": "fa295e027764e65c0f58eef3ae5ea444ab8bdc11019549d527f5d44d755821da",
+      "labels": "10 0.310000 0.364667 0.517500 0.728000\n"
+    },
+    {
+      "path": "valid/fone-f2_jpg.rf.d2bf1fa672d27d69fb825d795eba44f5.jpg",
+      "split": "val",
+      "stem": "usd_d6138fc4148dd90d65",
+      "sha256": "dc8b7d28b42adaa5b04aebe8f4cf3790ea9e2f7e7b2db9abe53f82c8c4c3326a",
+      "labels": "9 0.512068 0.465720 0.962166 0.791847\n"
+    },
+    {
+      "path": "valid/bone-f47_jpg.rf.971bb9154765fa75de2e14af6f29ad35.jpg",
+      "split": "val",
+      "stem": "usd_6bb90106d51042c0f9",
+      "sha256": "612f96a0a975785edff4ad823171dddcfd7faa176114f182f2f621ffabf9191f",
+      "labels": "9 0.500000 0.509061 0.971950 0.830421\n"
+    },
+    {
+      "path": "valid/btend-f53_jpg.rf.c225634bf2064fb29478c99d00a2a15c.jpg",
+      "split": "val",
+      "stem": "usd_3ce84a10137ed0326f",
+      "sha256": "496e396999a5e2536231cfee0998d79377d1856c7cd3fa7d683c561a41018c86",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "valid/5Dollar_130_jpg.rf.5c4f56ee9be9fcdab08aacc18078321e.jpg",
+      "split": "val",
+      "stem": "usd_37490d8062061449b4",
+      "sha256": "3a80c5728387d79bd2df547552d9bfa37a5906473955fa87da2d119975fb3cec",
+      "labels": "10 0.496364 0.493902 0.945455 0.922764\n"
+    },
+    {
+      "path": "valid/ffive-f34_jpg.rf.3ffb6289fc70f16648969154a2c8bf84.jpg",
+      "split": "val",
+      "stem": "usd_24ab875571ef49436d",
+      "sha256": "dc7d10cf98305f84919fc658fe4efc58bb293183b32c1cc0c798334876b3e3ae",
+      "labels": "10 0.511905 0.496367 0.957837 0.937954\n"
+    },
+    {
+      "path": "valid/fone-f34_jpg.rf.4415ed49b99e89f6a96f3ef635bd465b.jpg",
+      "split": "val",
+      "stem": "usd_6f16d9a0845c393a70",
+      "sha256": "13dffc4dcbc2ea9490e47105120b42be26f9a0906f1071012c855b928a3e1784",
+      "labels": "9 0.512068 0.465720 0.962166 0.791847\n"
+    },
+    {
+      "path": "valid/IMG_2202_jpeg.rf.f556a08b759eb261f9263776fa76122f.jpg",
+      "split": "val",
+      "stem": "usd_f4c95493d8caff19ae",
+      "sha256": "a248b267ef0282fccd76d4d1ad55417c6804b9af68bffbd9b4276b20de1c5aee",
+      "labels": "10 0.239592 0.875661 0.479184 0.248677\n"
+    },
+    {
+      "path": "valid/bfive-f23_jpg.rf.21e96ee022c215c1d654a85c6a943536.jpg",
+      "split": "val",
+      "stem": "usd_f705bd7b85dc23a7cf",
+      "sha256": "166872ea15f537254fb9a867570e176325682264b07afa2c22d79119d96aef3a",
+      "labels": "10 0.518743 0.498864 0.939320 0.846678\n"
+    },
+    {
+      "path": "valid/f-f49_jpg.rf.50ab5867a257b1778a2a054ab294a142.jpg",
+      "split": "val",
+      "stem": "usd_6d73a1939dde62deed",
+      "sha256": "8a304f590a87d2c5f64bbb5969d98ce4bf19a184b7fae0a4c309b495394282b6",
+      "labels": "9 0.491986 0.473361 0.969516 0.924863\n"
+    },
+    {
+      "path": "valid/ftend-f24_jpg.rf.9acc3bcdd73129e9dd500d1db241a7af.jpg",
+      "split": "val",
+      "stem": "usd_2f9f78d8562c1dae11",
+      "sha256": "640f258e5e9eb555f662689e4995859e2f23b3dcdf0315e7c7783f2fa1e82678",
+      "labels": "11 0.490868 0.488356 0.960861 0.883557\n"
+    },
+    {
+      "path": "valid/b-f35_jpg.rf.6e5c4d4b91cc38a9dded71fbf8f11fc1.jpg",
+      "split": "val",
+      "stem": "usd_f2a563969f843595bd",
+      "sha256": "df15e4183c115a6b819290fc3f561274f284990016b9720c69dceefa5a67da76",
+      "labels": "9 0.497793 0.475618 0.962169 0.856307\n"
+    },
+    {
+      "path": "valid/5Dollar_138_jpg.rf.ee021b9742ec6342640f2765896a3673.jpg",
+      "split": "val",
+      "stem": "usd_20c866738118b9ac72",
+      "sha256": "f4209c49ddba5c324062c69cb572ddb2a97772daadbe236c73674a4cc4c5f575",
+      "labels": "10 0.492500 0.238784 0.965000 0.451520\n"
+    },
+    {
+      "path": "valid/btend-f41_jpg.rf.3ccedb8ad3d637d357c80ccf6ce82b56.jpg",
+      "split": "val",
+      "stem": "usd_e660c713e162317da0",
+      "sha256": "5d4872229d27673df9df189299da73a7f69ffd8c5ba4c078ec4f01ea3e77f59a",
+      "labels": "11 0.489726 0.506390 0.956621 0.731629\n"
+    },
+    {
+      "path": "valid/ftend-f67_jpg.rf.150cafd1a3f160d66168776971263cad.jpg",
+      "split": "val",
+      "stem": "usd_84246bb3b31fde14cb",
+      "sha256": "2a57e4f9273e4d75169e5eaa6fe242edb8415226afaa9b7c1789e696c88661dc",
+      "labels": "11 0.490868 0.488356 0.960861 0.883557\n"
+    },
+    {
+      "path": "valid/fty-f42_jpg.rf.449195bfebee9b2faa3e8014e2d30d3f.jpg",
+      "split": "val",
+      "stem": "usd_a402b72d173dcd6195",
+      "sha256": "26aea7ae1e21cd58c8cc0a57492ac8ea61220eb704680103a24b1837171d77dd",
+      "labels": "13 0.525202 0.492035 0.934812 0.891383\n"
+    },
+    {
+      "path": "valid/1Dollar_129_jpg.rf.e9e0728a488955fc84da6274feac771e.jpg",
+      "split": "val",
+      "stem": "usd_8cd0b20c506f9a0b54",
+      "sha256": "62e4e83cb4cb7897213f3f5a9750ea82c4e00267bddb2b3e95a867d873235b0d",
+      "labels": "9 0.515625 0.511461 0.953750 0.936963\n"
+    },
+    {
+      "path": "valid/5Dollar_139_jpg.rf.c1510d68cff68ef3e5b3a20e239a01c6.jpg",
+      "split": "val",
+      "stem": "usd_8c0b4b40c92599bf4d",
+      "sha256": "04d3d89383f92449754c372c046c1f260920dac02467a4f15382fad633bd3868",
+      "labels": "10 0.496154 0.558962 0.978462 0.841195\n"
+    },
+    {
+      "path": "valid/bone-f43_jpg.rf.41a043752a5bb0bdd80b6ce9c6a0f38e.jpg",
+      "split": "val",
+      "stem": "usd_bece4665000aff2e3a",
+      "sha256": "cfa92a200f921f2cb689ed2d6608b6313fc9ffdd9d1f57348f2b3e31703bbd19",
+      "labels": "9 0.500000 0.509061 0.971950 0.830421\n"
+    },
+    {
+      "path": "valid/1Dollar_200_jpeg.rf.8eeb3fabdf769ea224d021663f83791a.jpg",
+      "split": "val",
+      "stem": "usd_69c456ee96d1605f68",
+      "sha256": "1ddfdc456e5bd37cd619b019a73df3d27ee2a46d060fc95c73c5a209db966901",
+      "labels": "9 0.498750 0.487500 0.692500 0.925000\n"
+    },
+    {
+      "path": "valid/IMG_1896_jpg.rf.d56e66ee5074003c24ee14d2684a5839.jpg",
+      "split": "val",
+      "stem": "usd_821ec712b4fc8f523f",
+      "sha256": "9548c2c9265beb590fdd3bde2721d313a716c49535c848c8b20d2d7dbc3b70e8",
+      "labels": "12 0.491237 0.477183 0.627976 0.206845\n"
+    },
+    {
+      "path": "valid/bod-f28_jpg.rf.37b0e7beae968de8eaedf4590ec704f6.jpg",
+      "split": "val",
+      "stem": "usd_800d9e7c8cb7bf6744",
+      "sha256": "4a004bcd775dcd896f8fe1772d508c32ad6c69fe38dfa95cfc8d8cf9bcecdf6b",
+      "labels": "14 0.501706 0.504579 0.940420 0.862622\n"
+    },
+    {
+      "path": "valid/1Dollar_124_jpg.rf.4de2fe99a8cbff2be7ee2527e665e77f.jpg",
+      "split": "val",
+      "stem": "usd_2ccf7a09f0cf81f118",
+      "sha256": "3b48835ead61dd3d01970ec4a4e9192406d09217186bfe4d107ed5f2cccb143e",
+      "labels": "9 0.503000 0.505896 0.924000 0.884434\n"
+    },
+    {
+      "path": "valid/IMG_2168_jpeg_jpg.rf.f4d775f6566554bcf9381082d8b29cc3.jpg",
+      "split": "val",
+      "stem": "usd_862b52bcd184b91108",
+      "sha256": "f20437435871b7a9db902885c4c08c0039c5907918cbf9fb1805d83133781e32",
+      "labels": "11 0.498412 0.489231 0.426717 0.147113\n"
+    },
+    {
+      "path": "valid/bfifty-f59_jpg.rf.5f0b6a91cee10b18eff41b165a4b0b93.jpg",
+      "split": "val",
+      "stem": "usd_0138fb54d48fabce46",
+      "sha256": "6161a9c800601b29699448c49b615ce603ede904aa95bba0ad90d2ec04d5e493",
+      "labels": "13 0.505219 0.515479 0.953033 0.904248\n"
+    },
+    {
+      "path": "valid/5Dollar_55_jpg.rf.1fab46b12f24447e8f7aa6d73ffcae27.jpg",
+      "split": "val",
+      "stem": "usd_09cbc9bf9dc63346be",
+      "sha256": "9fce4bde357c3a28813ca56d7a5a1e3947430c4bc4448e16a3299a765defe2a0",
+      "labels": "10 0.550333 0.504125 0.447333 0.676250\n"
+    },
+    {
+      "path": "valid/bty-f55_jpg.rf.0692408222a746636a2129e0920df663.jpg",
+      "split": "val",
+      "stem": "usd_e1bd34bda27d49c154",
+      "sha256": "ed1708e16cc3b300043dc9bbb7fd711b990b7d9097d0cc8ce90c1f0f2c2352e5",
+      "labels": "13 0.512601 0.484057 0.947245 0.828358\n"
+    },
+    {
+      "path": "valid/btwenty-f12_jpg.rf.0f0b88837aab77145e17c3155d9144f7.jpg",
+      "split": "val",
+      "stem": "usd_d69fbe9d93fee6ed4a",
+      "sha256": "07fbf47b354996d8b23b34438b24711cdbe7895f8cfd1b1e32176af054afe05e",
+      "labels": "12 0.504566 0.537063 0.946510 0.830769\n"
+    },
+    {
+      "path": "valid/ftend-f15_jpg.rf.40c259ff7f2e42a11d1cba5f749d0709.jpg",
+      "split": "val",
+      "stem": "usd_c1473d2b34d91145a4",
+      "sha256": "5b71ca2f8663aacccb4305e6d5988f8036562405a7f9adcf24e788810a582181",
+      "labels": "11 0.490868 0.488356 0.960861 0.883557\n"
+    },
+    {
+      "path": "valid/ftwy-f62_jpg.rf.c244f8512494bdb8027ea632761058e2.jpg",
+      "split": "val",
+      "stem": "usd_490903596fa432da7b",
+      "sha256": "42392080701e686f4b07984b44a4a99dfa093a7e68f5c0c936b6c01f2f960e10",
+      "labels": "12 0.500271 0.490051 0.977254 0.885731\n"
+    },
+    {
+      "path": "valid/bten-f67_jpg.rf.7235317cfed202695220000206353d3e.jpg",
+      "split": "val",
+      "stem": "usd_d073807a52d341c54c",
+      "sha256": "ef0c052df66e882c6dec2df1037d4488288618f4f311952d5a69e81e1a13ed2a",
+      "labels": "11 0.501802 0.491415 0.944845 0.889284\n"
+    }
+  ]
+}

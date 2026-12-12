@@ -1,0 +1,53 @@
+# Local Python environments, caches, and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and transient output
+.env
+.env.*
+!.env.example
+*.log
+*.part
+artifacts/
+
+# Model checkpoints and training output: keep only the evaluated release.
+*.pt
+/runs/*
+!/runs/multicurrency_release/
+/runs/multicurrency_release/*
+!/runs/multicurrency_release/model_card.json
+!/runs/multicurrency_release/weights/
+/runs/multicurrency_release/weights/*
+!/runs/multicurrency_release/weights/best.pt
+
+# Generated/third-party datasets. Keep only the small runtime assets and
+# provenance needed by a fresh clone. Catalogue scans are fetched separately.
+/data/*
+!/data/banknotes/
+/data/banknotes/*
+!/data/banknotes/SOURCE.md
+!/data/banknotes/SOURCE_LICENSE.txt
+!/data/banknotes/source/
+/data/banknotes/source/*
+!/data/banknotes/source/train/
+!/data/banknotes/source/train/*
+!/data/multicurrency/
+/data/multicurrency/*
+!/data/multicurrency/million_source.json
+!/data/public_banknotes/
+/data/public_banknotes/*
+!/data/public_banknotes/appearance.npz
+!/data/public_banknotes/references/
+/data/public_banknotes/references/*
+!/data/public_banknotes/references/manifest.json

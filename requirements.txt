@@ -1,0 +1,6 @@
+ultralytics==8.4.198
+PyYAML>=6,<7
+Pillow>=10,<13
+requests>=2.31,<3
+opencv-python>=4.8,<5
+numpy>=1.26,<3

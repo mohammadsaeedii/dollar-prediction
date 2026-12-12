@@ -1,0 +1,1003 @@
+{
+  "references": [
+    {
+      "class": "rial_1000",
+      "file": "0f15153a79ab66b30c86.jpg",
+      "sha256": "0f15153a79ab66b30c86bfc608efe4439d2cb1971573f6493c36dde079049b1a",
+      "page": "https://globenote.net/banknote/iran/iran-1000-rials-1992-pick-143/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0143ao.jpg",
+      "width": 600,
+      "height": 295
+    },
+    {
+      "class": "rial_1000",
+      "file": "955a242e57fc4e602319.jpg",
+      "sha256": "955a242e57fc4e602319ce444401b0f6edff09058b09b3e214ede2e12c4c0b7e",
+      "page": "https://globenote.net/banknote/iran/iran-1000-rials-1992-pick-143/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0143ar.jpg",
+      "width": 600,
+      "height": 292
+    },
+    {
+      "class": "rial_10000",
+      "file": "a753c266206bd3d31568.jpg",
+      "sha256": "a753c266206bd3d31568fea988e46b22ef115cd3c6353b4aa635b337e93d9cb4",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-1992-pick-146/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0146ao.jpg",
+      "width": 600,
+      "height": 287
+    },
+    {
+      "class": "rial_10000",
+      "file": "6911250dd642e0588e05.jpg",
+      "sha256": "6911250dd642e0588e052879f20757d293858149bf7523fb69af5630121ffbc7",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-1992-pick-146/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0146ar.jpg",
+      "width": 600,
+      "height": 284
+    },
+    {
+      "class": "rial_10000",
+      "file": "6acdbed92f99792770b5.jpg",
+      "sha256": "6acdbed92f99792770b5748e0d8db863d7f42323cad522296cb189dd0bf5d780",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-2017-pick-159/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0159o.jpg",
+      "width": 600,
+      "height": 299
+    },
+    {
+      "class": "rial_10000",
+      "file": "3da862e0ffcb8bd6d551.jpg",
+      "sha256": "3da862e0ffcb8bd6d551236f80f54bc203d32e52b62633fc19e0de02251e8ff1",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-2017-pick-159/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0159r.jpg",
+      "width": 600,
+      "height": 299
+    },
+    {
+      "class": "rial_10000",
+      "file": "35ec98dfc43ed349aea1.jpg",
+      "sha256": "35ec98dfc43ed349aea1c77b318a00c1a71294bcb6b55500949cc926c8650c7c",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-2022-pick-160/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0160o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "rial_10000",
+      "file": "6138182b09b701bfae90.jpg",
+      "sha256": "6138182b09b701bfae90506b3260a1f90d87bb12dc7c8c45f224af5f540d6c1a",
+      "page": "https://globenote.net/banknote/iran/iran-10000-rials-2022-pick-160/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0160r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "rial_100000",
+      "file": "ee5df60f31f04c9c79ce.jpg",
+      "sha256": "ee5df60f31f04c9c79ce94d0a47e03eea9e03204127a432c8655f09979a0e5a0",
+      "page": "https://globenote.net/banknote/iran/iran-100000-rials-2010-pick-151/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0151o.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "rial_100000",
+      "file": "92b3cce70a8755e6d8a0.jpg",
+      "sha256": "92b3cce70a8755e6d8a0eb903a687788265cfcdb60bd94ce496f92062e453a12",
+      "page": "https://globenote.net/banknote/iran/iran-100000-rials-2010-pick-151/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0151r.jpg",
+      "width": 600,
+      "height": 280
+    },
+    {
+      "class": "rial_100000",
+      "file": "1c8a6354cc42905073e2.jpg",
+      "sha256": "1c8a6354cc42905073e28fac9b7851cda5c58c8cf42376ddd58ed02463ddc7d5",
+      "page": "https://globenote.net/banknote/iran/iran-100000-rials-2026-pick-163/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW2021-100000o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "rial_100000",
+      "file": "bf5c22bd8532179f3a9b.jpg",
+      "sha256": "bf5c22bd8532179f3a9bc5769fe2e16e1d82b663d47cffb0f08d77eea2b77b42",
+      "page": "https://globenote.net/banknote/iran/iran-100000-rials-2026-pick-163/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW2021-100000r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "54e11c5903c12f35a7c2.jpg",
+      "sha256": "54e11c5903c12f35a7c2def2c7bb992ecb98561d77e2deb1bb4ccbbcaebf8646",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2008-pick-154a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2010-1000000o.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "0a5097e2953c94766192.jpg",
+      "sha256": "0a5097e2953c947661921330c505578e7493bd4f947bce72393ba536cd2e1e26",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2008-pick-154a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2010-1000000r.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "e0ec620fb8aa26db50f5.jpg",
+      "sha256": "e0ec620fb8aa26db50f55d0913244ae7a4121d183632c4ab01789deaa12637f0",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2009-pick-154b/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2014-1000000o.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "1bd041cc18eb1461dc71.jpg",
+      "sha256": "1bd041cc18eb1461dc71ee72cef00f2640c2b6c7d39bfb37976607d970197b9d",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2009-pick-154b/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2014-1000000r.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "663b750e64525cb95248.jpg",
+      "sha256": "663b750e64525cb9524824578944a9980af967e6c184c742ffd7e7b541f67de6",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2020-pick-165/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2020-1000000o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "2766334b2f383a89ac45.jpg",
+      "sha256": "2766334b2f383a89ac45f61fd1caada87949854c96b78c6bb94b195b159311cc",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2020-pick-165/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2020-1000000r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "0311be17fb3d46a5dfeb.jpg",
+      "sha256": "0311be17fb3d46a5dfeb721f810ba270a66cc5173013f998e89e786506b1a038",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2022-pick-166/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0166o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "7609a369464dfaee2897.jpg",
+      "sha256": "7609a369464dfaee2897fec7b78f6ee03581734fb8aeeb733182b6107ce5211b",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2022-pick-166/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0166r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "df38759c366e5d814127.jpg",
+      "sha256": "df38759c366e5d814127386652ed37f4c61c1f3edc4954129a5b0ed9db0e1069",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2026-pick-166a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/iran-1000000-rials-2026-f-1024x453.jpg",
+      "width": 1024,
+      "height": 453
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "file": "0e119260a32d93a31916.jpg",
+      "sha256": "0e119260a32d93a319169f8b35f7d47eedf984d1abc114cc6f54c8868c906155",
+      "page": "https://globenote.net/banknote/iran/iran-1000000-rials-2026-pick-166a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/iran-1000000-rials-2026-b.jpg",
+      "width": 1269,
+      "height": 565
+    },
+    {
+      "class": "iran_cheque_10000000",
+      "file": "5be46202f082b5f03fd2.jpg",
+      "sha256": "5be46202f082b5f03fd20e4ff749a8fbc4c3966816460cc9e4ada97befd338b1",
+      "page": "https://globenote.net/banknote/iran/iran-10000000-rials-2025-pick-169/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0169o.jpg",
+      "width": 600,
+      "height": 272
+    },
+    {
+      "class": "iran_cheque_10000000",
+      "file": "8abd5f62131220fd1e20.jpg",
+      "sha256": "8abd5f62131220fd1e2014990be51116f77da6ce1493a4ff7b978dfea1087e61",
+      "page": "https://globenote.net/banknote/iran/iran-10000000-rials-2025-pick-169/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0169r.jpg",
+      "width": 600,
+      "height": 270
+    },
+    {
+      "class": "rial_2000",
+      "file": "768fe5c22c4c163077e6.jpg",
+      "sha256": "768fe5c22c4c163077e6fc41bfa1129e5ed2e5ef3291070017d9ea73d8d73f6f",
+      "page": "https://globenote.net/banknote/iran/iran-2000-rials-2005-pick-144/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0144o.jpg",
+      "width": 600,
+      "height": 289
+    },
+    {
+      "class": "rial_2000",
+      "file": "726174ac719d2255172e.jpg",
+      "sha256": "726174ac719d2255172e2017d610f3fd47f38ae37e4763860b56080b59c243b0",
+      "page": "https://globenote.net/banknote/iran/iran-2000-rials-2005-pick-144/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0144r.jpg",
+      "width": 600,
+      "height": 288
+    },
+    {
+      "class": "rial_20000",
+      "file": "c370c36256dc1bb8c628.jpg",
+      "sha256": "c370c36256dc1bb8c6289fe5b0e0f1e52e182315ffbfbd3291bff5774526e65c",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2004-pick-147/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0147ao.jpg",
+      "width": 600,
+      "height": 285
+    },
+    {
+      "class": "rial_20000",
+      "file": "6175f28d3900e0794918.jpg",
+      "sha256": "6175f28d3900e0794918d94baea39430d68e4f4560756fc5e44a8ff7a1670793",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2004-pick-147/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0147ar.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "rial_20000",
+      "file": "6970c16c66569340b643.jpg",
+      "sha256": "6970c16c66569340b643651a2d8dd75c7d124467930a118353c06c2052c99d22",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2005-pick-148/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0148ao.jpg",
+      "width": 600,
+      "height": 287
+    },
+    {
+      "class": "rial_20000",
+      "file": "ee9f79b45f4fc7a06e5b.jpg",
+      "sha256": "ee9f79b45f4fc7a06e5bac2e3e3c67392ed95a078ce1c5b468367d2b1b2ac4c8",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2005-pick-148/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0148ar.jpg",
+      "width": 600,
+      "height": 284
+    },
+    {
+      "class": "rial_20000",
+      "file": "a913b79b3f52a14995d0.jpg",
+      "sha256": "a913b79b3f52a14995d0b9c0905c88b0a0a2417ebfc8d491d350b63b8a08b3e1",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2009-pick-150a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0150A2-2o.jpg",
+      "width": 600,
+      "height": 282
+    },
+    {
+      "class": "rial_20000",
+      "file": "39c057a5860389b1f89f.jpg",
+      "sha256": "39c057a5860389b1f89f9bf66807e3ff90f16bb8e182f52fb8617c0e528c224b",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2009-pick-150a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0150A2-2r.jpg",
+      "width": 600,
+      "height": 282
+    },
+    {
+      "class": "rial_20000",
+      "file": "c5a32535bae49c69259b.jpg",
+      "sha256": "c5a32535bae49c69259bd2efda0619e809382110c7b9b181580ca6232082fefb",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2014-pick-153/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0153o.jpg",
+      "width": 586,
+      "height": 285
+    },
+    {
+      "class": "rial_20000",
+      "file": "6983751db6d9a86f8cee.jpg",
+      "sha256": "6983751db6d9a86f8cee0cdc6018f5f0317d2d56b72f8dafb58dd4981afa447d",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2014-pick-153/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0153r.jpg",
+      "width": 600,
+      "height": 287
+    },
+    {
+      "class": "rial_20000",
+      "file": "72c2ad0236d2a31e310d.jpg",
+      "sha256": "72c2ad0236d2a31e310d18a18a202fe77ff6a692b4105112a8469a53446b756c",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2022-pick-161/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0161o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "rial_20000",
+      "file": "f132b0ec10d5a31b08e6.jpg",
+      "sha256": "f132b0ec10d5a31b08e6cbb4951c6304f713b23befb62d8a7b9151106016052a",
+      "page": "https://globenote.net/banknote/iran/iran-20000-rials-2022-pick-161/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0161r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_2000000",
+      "file": "5e746cc4ebc5e1d45737.jpg",
+      "sha256": "5e746cc4ebc5e1d45737649780a2333e60d03162b761c4c3657ce6fb745a48b9",
+      "page": "https://globenote.net/banknote/iran/iran-2000000-rials-2008-pick-154c/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0154C2o.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_2000000",
+      "file": "0d4889e9f00e16e4f7df.jpg",
+      "sha256": "0d4889e9f00e16e4f7dfda742a4d1136fb98c9e99ca6e49288c6ff627023e83e",
+      "page": "https://globenote.net/banknote/iran/iran-2000000-rials-2008-pick-154c/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0154C2r.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "iran_cheque_2000000",
+      "file": "b9d4c472a2b7c7aa35e7.jpg",
+      "sha256": "b9d4c472a2b7c7aa35e703ee4fc7659b3027ca8f743de2da99a63a02522fe11b",
+      "page": "https://globenote.net/banknote/iran/iran-2000000-rials-2025-pick-167/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0167o.jpg",
+      "width": 600,
+      "height": 266
+    },
+    {
+      "class": "iran_cheque_2000000",
+      "file": "6fc5b90fd8344c58a5ce.jpg",
+      "sha256": "6fc5b90fd8344c58a5cecb356d4fe533f9c5086592f149c2c72a3f1515837c90",
+      "page": "https://globenote.net/banknote/iran/iran-2000000-rials-2025-pick-167/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0167r.jpg",
+      "width": 600,
+      "height": 272
+    },
+    {
+      "class": "rial_500",
+      "file": "6aaf333ea83f074ee8e5.jpg",
+      "sha256": "6aaf333ea83f074ee8e560846e839aebb9332df1ec25de8d74bc4db40b0c0827",
+      "page": "https://globenote.net/banknote/iran/iran-500-rials-2009-pick-142/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI-500o.jpg",
+      "width": 600,
+      "height": 302
+    },
+    {
+      "class": "rial_500",
+      "file": "61fb24940871b89b03f3.jpg",
+      "sha256": "61fb24940871b89b03f325b255451a6f6f437afb86478e05e47a5c48bd7d064d",
+      "page": "https://globenote.net/banknote/iran/iran-500-rials-2009-pick-142/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI-500r.jpg",
+      "width": 600,
+      "height": 306
+    },
+    {
+      "class": "rial_5000",
+      "file": "232f63110f19923f6e7e.jpg",
+      "sha256": "232f63110f19923f6e7eccb7a104c31b4b147a0d5b37355c4f9608ab993f6cf3",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-1993-pick-145/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0145ao.jpg",
+      "width": 600,
+      "height": 288
+    },
+    {
+      "class": "rial_5000",
+      "file": "8f35264be099cb870d4b.jpg",
+      "sha256": "8f35264be099cb870d4b5793facab6af7fa8ffc0494adcbd357b524552641697",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-1993-pick-145/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0145ar.jpg",
+      "width": 600,
+      "height": 290
+    },
+    {
+      "class": "rial_5000",
+      "file": "92c13d4ea8fd483ef0a1.jpg",
+      "sha256": "92c13d4ea8fd483ef0a1c73aa3a2df0005e872a6cd5edca1c31b7576ce39c155",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-2009-pick-150/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0150o.jpg",
+      "width": 600,
+      "height": 288
+    },
+    {
+      "class": "rial_5000",
+      "file": "b1a7e0c3127b88255bcc.jpg",
+      "sha256": "b1a7e0c3127b88255bccc60c5cfdc193d96babcc0de07f875e43e375b601dacf",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-2009-pick-150/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0150r.jpg",
+      "width": 600,
+      "height": 289
+    },
+    {
+      "class": "rial_5000",
+      "file": "dae1a0611e335fb42c63.jpg",
+      "sha256": "dae1a0611e335fb42c63dc87b7fa0f1a8506b0f26ab87ce197d9b29362d4bcbb",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-2013-pick-152/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0152o.jpg",
+      "width": 600,
+      "height": 289
+    },
+    {
+      "class": "rial_5000",
+      "file": "e23e2a8f8bacf69a5d8b.jpg",
+      "sha256": "e23e2a8f8bacf69a5d8bba163827fbc726cad71fc361f0e62de6541567cff6b0",
+      "page": "https://globenote.net/banknote/iran/iran-5000-rials-2013-pick-152/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0152r.jpg",
+      "width": 600,
+      "height": 285
+    },
+    {
+      "class": "rial_50000",
+      "file": "72a2cf6d7b09e2d2585f.jpg",
+      "sha256": "72a2cf6d7b09e2d2585fa7995fd68e9f92fc882817de4bde9149f8113a6d7eec",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2007-pick-149/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0149ao.jpg",
+      "width": 600,
+      "height": 282
+    },
+    {
+      "class": "rial_50000",
+      "file": "9b23c40f3af938e4dbce.jpg",
+      "sha256": "9b23c40f3af938e4dbcedd5c3ee480624cf4323b622be9f68b5a659f8824d294",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2007-pick-149/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0149ar.jpg",
+      "width": 600,
+      "height": 281
+    },
+    {
+      "class": "rial_50000",
+      "file": "2da59a25a76887485b2f.jpg",
+      "sha256": "2da59a25a76887485b2f4da97d42c1d4a2cc3ea02559337800c9a088762ec675",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2014-pick-155/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0155o.jpg",
+      "width": 600,
+      "height": 276
+    },
+    {
+      "class": "rial_50000",
+      "file": "805cd167209aec1036e8.jpg",
+      "sha256": "805cd167209aec1036e89c3ddb4eea5efe8b837f06baafaa5dbe427ffed5f72d",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2014-pick-155/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0155r.jpg",
+      "width": 600,
+      "height": 277
+    },
+    {
+      "class": "rial_50000",
+      "file": "96f37b971afb91afefca.jpg",
+      "sha256": "96f37b971afb91afefca8858e50f518bfcb073512aa31dd7737c0e159cad8aac",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2022-pick-162/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW2021-050000o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "rial_50000",
+      "file": "b54087c7d9bef64b899f.jpg",
+      "sha256": "b54087c7d9bef64b899fed82ebd7ccec6d92725cdf25a36176e5989f922491f2",
+      "page": "https://globenote.net/banknote/iran/iran-50000-rials-2022-pick-162/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW2021-050000r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "f660f8c0684e54da1bde.jpg",
+      "sha256": "f660f8c0684e54da1bdea34cac2b22182ee55e82c0adf6dd91930306bf54947d",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2002-pick-153a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0154-11o.jpg",
+      "width": 600,
+      "height": 279
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "a10877efcec92ce91b52.jpg",
+      "sha256": "a10877efcec92ce91b52480da452cb8768b335628d9f57a32a7f917e31189c1c",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2002-pick-153a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0154-11r.jpg",
+      "width": 600,
+      "height": 278
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "1888dd7219a6c31db869.jpg",
+      "sha256": "1888dd7219a6c31db8699af6a81869e20e1208e674de129076546aa3d65250c9",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2014-pick-154/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0154-2o.jpg",
+      "width": 600,
+      "height": 289
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "edccd4c96f45f604280d.jpg",
+      "sha256": "edccd4c96f45f604280dfc676d968691f37c40323a8ebc73cc2dbac326e93462",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2014-pick-154/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRN0154-2r.jpg",
+      "width": 600,
+      "height": 292
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "c246c904c97c7e7b63c6.jpg",
+      "sha256": "c246c904c97c7e7b63c6b044efc79a08883c0ddc9c9d7d010de9453768946087",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2018-pick-164/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2018-0500000o.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "dfdd61fa35bf24d5e20b.jpg",
+      "sha256": "dfdd61fa35bf24d5e20bce72849dcf0c85e5ffdf506fce22ad91825601aa3834",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2018-pick-164/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNWCBIRI2018-0500000r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "97abca6866d3f0c6f069.jpg",
+      "sha256": "97abca6866d3f0c6f0697499537ad2b3736b10d3c6e44b6c1681517c747c5c9f",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2025-pick-164a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0164A2o.jpg",
+      "width": 600,
+      "height": 270
+    },
+    {
+      "class": "iran_cheque_500000",
+      "file": "1e3b6f535d3c022bb6c9.jpg",
+      "sha256": "1e3b6f535d3c022bb6c90c96633aa1cc5f342bef5331ba901d6f4fa0a48670d7",
+      "page": "https://globenote.net/banknote/iran/iran-500000-rials-2025-pick-164a/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0164A2r.jpg",
+      "width": 600,
+      "height": 270
+    },
+    {
+      "class": "iran_cheque_5000000",
+      "file": "ddb2315480b79d932185.jpg",
+      "sha256": "ddb2315480b79d9321851743c25ea060125f3e9f30e505326d8770a97265606c",
+      "page": "https://globenote.net/banknote/iran/iran-5000000-rials-2025-pick-168/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0168o.jpg",
+      "width": 600,
+      "height": 270
+    },
+    {
+      "class": "iran_cheque_5000000",
+      "file": "610f44b61cde87d1c0fc.jpg",
+      "sha256": "610f44b61cde87d1c0fceef061eb4d42b43d08bef8557c0300fcd12e588291cb",
+      "page": "https://globenote.net/banknote/iran/iran-5000000-rials-2025-pick-168/",
+      "url": "https://globenote.net/wp-content/uploads/2026/07/IRNW0168r.jpg",
+      "width": 600,
+      "height": 273
+    },
+    {
+      "class": "usd_1",
+      "file": "6fc2b55cf801b3e7515b.jpg",
+      "sha256": "6fc2b55cf801b3e7515bba274f4b0b8c709e3447285b7f3b44cf3c886b7b7cd5",
+      "page": "https://www.uscurrency.gov/denominations/1",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/1_1963-present-front-1_0.jpg.jpg?itok=4Y3M6xCA",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_1",
+      "file": "7d854e3448e8d9b7faf8.jpg",
+      "sha256": "7d854e3448e8d9b7faf8c712588904cef2e9f604ee073d597ed60e154b93cb79",
+      "page": "https://www.uscurrency.gov/denominations/1",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/1_1963-present-back.jpg.jpg?itok=n66njH2q",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_2",
+      "file": "0466c169643eda06770a.jpg",
+      "sha256": "0466c169643eda06770a922b8c4748c1cb83082f76ba67c84218bb2f41dce4b4",
+      "page": "https://www.uscurrency.gov/denominations/2",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/2_1976-present-front%20%281%29.jpg.jpg?itok=V0CwcpFo",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_2",
+      "file": "8c59b31d53dea5c0c610.jpg",
+      "sha256": "8c59b31d53dea5c0c610ef43e70e796a34b31f214e936423a2fe6d5c1b58b550",
+      "page": "https://www.uscurrency.gov/denominations/2",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/2_1976-present-back.jpg.jpg?itok=f3pKoM59",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "bc7b3fa703283c6fa6e2.jpg",
+      "sha256": "bc7b3fa703283c6fa6e2cf6e407d4735052ddcf29bfb26a5f965651e2f0c5753",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/%245-FRN-2021-face.png.jpg?itok=RcxNac5p",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "fa4834f2d6c763c385bd.jpg",
+      "sha256": "fa4834f2d6c763c385bd7f908c1cbc93e48f7981519bfb4d20bd6c5ddb308427",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_2008-present-back.jpg.jpg?itok=q7f8yxgd",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "d828ed33da58a2278d77.jpg",
+      "sha256": "d828ed33da58a2278d77e29b27402459d518d918995f4792a8c7f907a4811653",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_2000-2008-front_0.jpg.jpg?itok=oIQrYj2F",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "dfae1afa86edd0b88840.jpg",
+      "sha256": "dfae1afa86edd0b8884004dda2f43462837a1e9b55be3f0945248b25eb2dd2e4",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_2000-2008-back_0.jpg.jpg?itok=bm_apicc",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "2174f76de6084bd9d13a.jpg",
+      "sha256": "2174f76de6084bd9d13ae3997cdec88eca76fceec04a607f4a16fd579939be03",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_1993-2000-front_0.jpg.jpg?itok=M9XymvVO",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "2ceddb27379fc5b8f2a0.jpg",
+      "sha256": "2ceddb27379fc5b8f2a072df9b1fafcf51b2a04934e0118313a764651da86720",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_1993-2000-back_0.jpg.jpg?itok=2bFZLpyk",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "bf81fe3afbe9b35ad301.jpg",
+      "sha256": "bf81fe3afbe9b35ad30120761e0d947f4d094ee98a8e11db1f67984e68225039",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_1914-1993-front_0.jpg.jpg?itok=EpMJVgy6",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_5",
+      "file": "4adadc99254a3d584c31.jpg",
+      "sha256": "4adadc99254a3d584c31d73b9435e8e11614e20693dfdadb7434457f76cb8434",
+      "page": "https://www.uscurrency.gov/denominations/5",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/5_1914-1993-back_0.jpg.jpg?itok=XncdZtia",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "ffc0536f8ad66be5fb45.jpg",
+      "sha256": "ffc0536f8ad66be5fb45ae50ebef977a8c2e703e86ae6a40ee0768e1cae6f712",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_2006-present-front-v2.1-jpg.jpg.jpg?itok=V3yT8Jl8",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "387b7a4a4e9dee110214.jpg",
+      "sha256": "387b7a4a4e9dee110214b4a27fce64445d548b4b48868b04c66d99217e0e7001",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_2006-present-back-v2.1.jpg.jpg?itok=DBxy7Xip",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "6d7d3144f8bfac744870.jpg",
+      "sha256": "6d7d3144f8bfac7448701e52145fb6dd86c58af5f7cc44ffd3eb2a0a3e0c67d7",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_2000-2006-front-v2_0.jpg.jpg?itok=Khh8Ty6d",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "e3e30f9b6d468b444a92.jpg",
+      "sha256": "e3e30f9b6d468b444a9205e2edcf1816bd6348079546df6fa24f9112745604bb",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_2000-2006-back_0.jpg.jpg?itok=aB44_fei",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "9a23c31e85b9cbd018fa.jpg",
+      "sha256": "9a23c31e85b9cbd018fab2a08c6c2550474856cb28adcd842593b4336e0171a7",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_1990-2000-front_0.jpg.jpg?itok=P24lFLlW",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "4edb7a1578e8774fa68a.jpg",
+      "sha256": "4edb7a1578e8774fa68a784000068895ee4cdbd627700745de66b03e24eb1c90",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_1990-2000-back_0.jpg.jpg?itok=QvVwS4Um",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "13233e31d70597bda777.jpg",
+      "sha256": "13233e31d70597bda777cfcef70fd9fee1fa6153f7a3579b0738fd0e870a6656",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/%2410-FRN-1928-face-resized-corrected.png.jpg?itok=yvkuPO-r",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "d209117daf2bca13bbac.jpg",
+      "sha256": "d209117daf2bca13bbac33ae25fdeb1bcba5307a3b7dde8038dc6c0f7e8c37ae",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_1914-1990-back_0.jpg.jpg?itok=VZH0c6ep",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_10",
+      "file": "5b40b1d42e434dfb6fce.jpg",
+      "sha256": "5b40b1d42e434dfb6fce342df48322f97d7dc8c2e8157cd3b54e16c3527ce49a",
+      "page": "https://www.uscurrency.gov/denominations/10",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/10_1914-1990-front_0.jpg.jpg?itok=UzLme3Ip",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "ed0d2769062f884a6548.jpg",
+      "sha256": "ed0d2769062f884a654883703f6c4b348469df69d1a27e53130fb2ade405c5c8",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_2003-present-front.jpg.jpg?itok=GcGWp1CN",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "19c913c4f63c7b6c0cc7.jpg",
+      "sha256": "19c913c4f63c7b6c0cc76a9691fe031d873234404cceb358f24e3b72aea9b935",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_2003-present-back.jpg.jpg?itok=Cr8qp8y8",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "383af6c7219998c7e2c4.jpg",
+      "sha256": "383af6c7219998c7e2c4dbc5f10b42918fdacb3876a5fa7a2da895ebde5b3e87",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1998-2003-front.jpg.jpg?itok=F9-whVXN",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "f49075c5e15e63146ad4.jpg",
+      "sha256": "f49075c5e15e63146ad46db595a717a55b129094c7b7b1fe24d240998e1724c6",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1998-2003-back.jpg.jpg?itok=5vdUgFzL",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "b85aca07554ab97598f2.jpg",
+      "sha256": "b85aca07554ab97598f2a1bee9fd76a1e4dd29bed7cfee00e443929789d8891f",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1990-1998-front_0.jpg.jpg?itok=89T_mzvg",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "2b9cfec0c52c6d802d9a.jpg",
+      "sha256": "2b9cfec0c52c6d802d9afed66367500756b77ff9f936964b2ebdccf7bc26c327",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1990-1998-back-ver2_0.jpg.jpg?itok=dUPzgZQN",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "00e448e478385689aa47.jpg",
+      "sha256": "00e448e478385689aa47b268c57f3279e8abc2b4290dee4a69f6416d7711106c",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20-FRN-1928-face.png.jpg?itok=zqO5HOBt",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "e021a3fec3866a31f32d.jpg",
+      "sha256": "e021a3fec3866a31f32d416d5c8cf3672acd7a8678450922108309fcdc6bbde4",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/%2420-FRN-1928-1934B-back-resized-corrected-2.png.jpg?itok=KrluRfNd",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "775f23cca93e5274e9d1.jpg",
+      "sha256": "775f23cca93e5274e9d157ab36eca876d970e3cfe5c695bee4f283327734420d",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1914-1990-front_0.jpg.jpg?itok=5CoAENLS",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_20",
+      "file": "273afe8e891d60de5e26.jpg",
+      "sha256": "273afe8e891d60de5e26c37cd5ad9cf19517210710ca7486fbac5557c2d8ff9a",
+      "page": "https://www.uscurrency.gov/denominations/20",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/20_1914-1990-back_0.jpg.jpg?itok=axgBVhRk",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "f712e39d073ad2bf8f3d.jpg",
+      "sha256": "f712e39d073ad2bf8f3d355a8915d911cd97def596646cd77f3e995a85f4eb29",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50-front-2004-present.jpg.jpg?itok=Uwr4DWQf",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "b22c2bca8b161b1af04f.jpg",
+      "sha256": "b22c2bca8b161b1af04f11c575bedc419732754b54231f946035b957b3b56649",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50-back-2004-present.jpg.jpg?itok=1O2AbbBY",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "36f996c56ddcf910cd87.jpg",
+      "sha256": "36f996c56ddcf910cd875617c0369de6a00cd059991be26424f82c235452c8a8",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1997-2004-front.jpg.jpg?itok=9gZBf0jC",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "ad91657e85fa8ad7c468.jpg",
+      "sha256": "ad91657e85fa8ad7c46822eaa63818982e7e5df213298bd31fae40acf4a82ccb",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1997-2004-back.jpg.jpg?itok=HB0uLE1O",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "f0f83bf2d2cb4c25d48b.jpg",
+      "sha256": "f0f83bf2d2cb4c25d48b3808ec3d4653fb15fe5b7c0ba9a9bf9aa2b9d61545f3",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1990-1997-front.jpg.jpg?itok=emQgy6QT",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "fad63bea9749f2c53f82.jpg",
+      "sha256": "fad63bea9749f2c53f82a4da49d70e501f4f7c844641b99b8e01f467341b2430",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1990-1997-back.jpg.jpg?itok=fCOqTqA0",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "31bf4f3d69d286cb6dad.jpg",
+      "sha256": "31bf4f3d69d286cb6dad860fb427f8d7068a06d5e396f3cde1b26191d0755bc1",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1914-1990-front.jpg.jpg?itok=syCpxESF",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_50",
+      "file": "39b44a94c16d08550d5f.jpg",
+      "sha256": "39b44a94c16d08550d5f3d2aa58b873548df0225336259d1183e884b4034c814",
+      "page": "https://www.uscurrency.gov/denominations/50",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/50_1914-1990-back.jpg.jpg?itok=4gmczgVo",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "f9d085a00b5150b192c9.jpg",
+      "sha256": "f9d085a00b5150b192c9a2e38b9cddc1186b49a2a66fb21e2af7a4db63b56004",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100-front-2013-present.jpg.jpg?itok=tVYD2VJT",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "ec97eb99fdfca9756c73.jpg",
+      "sha256": "ec97eb99fdfca9756c730400dbe9df965086351169b58334af0be08a66ca9dfb",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100-back-2013-present.jpg.jpg?itok=YbrfkL4e",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "92d778be2541ae40e7af.jpg",
+      "sha256": "92d778be2541ae40e7af5875d7e60d5d461bf9363c82b5a604e846ce13813147",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1996-2003-front_0.jpg.jpg?itok=UucTj8ab",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "bbb79cc5c44855654c08.jpg",
+      "sha256": "bbb79cc5c44855654c0882c42a13408519cc648d30ead61d0ceaad5abc90c1c2",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1996-2003-back_0.jpg.jpg?itok=wEJeaSGM",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "9f84e6cf031e98e43e9a.jpg",
+      "sha256": "9f84e6cf031e98e43e9a8132a5b2edb2e2422de4d29c35f7db145fe824c44d85",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1990-1996-front_0.jpg.jpg?itok=vM565RPd",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "5ae50bf5c8deed7ef576.jpg",
+      "sha256": "5ae50bf5c8deed7ef57655f1d28db0b4f846e6eb475268233333678cf9c847ef",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1990-1996-back.jpg.jpg?itok=YR85L9nF",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "1a9c31e81746d1ba17d2.jpg",
+      "sha256": "1a9c31e81746d1ba17d23bd9f53e57b0a68fdbbfa6a25d7f82175566eb53a08c",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1914-1990-front.jpg.jpg?itok=A-Mx2o7I",
+      "width": 1400,
+      "height": 600
+    },
+    {
+      "class": "usd_100",
+      "file": "1f3f616d8ce224812db4.jpg",
+      "sha256": "1f3f616d8ce224812db49be85e2b4efdc76ec924550b8f5150bef16b4b3652a8",
+      "page": "https://www.uscurrency.gov/denominations/100",
+      "url": "https://www.uscurrency.gov/sites/default/files/styles/bill_version/public/denominations/100_1914-1990-back.jpg.jpg?itok=3NzowY9y",
+      "width": 1400,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "https://globenote.net/banknote/iran/iran-1000000-rials-2022-pick-166/",
+  "training_references": [
+    "IRNW0166o.jpg",
+    "IRNW0166r.jpg",
+    "IRNWCBIRI2020-1000000o.jpg",
+    "IRNWCBIRI2020-1000000r.jpg",
+    "IRNWCBIRI2014-1000000o.jpg",
+    "IRNWCBIRI2010-1000000o.jpg"
+  ],
+  "validation_reference": [
+    "iran-1000000-rials-2026-f-768x340.jpg"
+  ],
+  "limitation": "Synthetic scenes and catalogue scans; no held-out webcam photos. Test shares the validation reference."
+}

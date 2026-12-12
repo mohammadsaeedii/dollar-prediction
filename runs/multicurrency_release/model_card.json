@@ -1,0 +1,243 @@
+{
+  "weights_sha256": "afa21fc9ca2299f24c30bb3672be77d5d6ada99c38873c8326fc7db0a34f7724",
+  "epochs_completed": 16,
+  "validation_per_class": [
+    {
+      "class": "rial_500",
+      "images": 6,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "ap50": 0.665
+    },
+    {
+      "class": "rial_1000",
+      "images": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "ap50": 0.995
+    },
+    {
+      "class": "rial_2000",
+      "images": 6,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "ap50": 0.665
+    },
+    {
+      "class": "rial_5000",
+      "images": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "ap50": 0.995
+    },
+    {
+      "class": "rial_10000",
+      "images": 6,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "ap50": 0.995
+    },
+    {
+      "class": "rial_20000",
+      "images": 6,
+      "precision": 0.7764505915061526,
+      "recall": 0.8333333333333334,
+      "ap50": 0.7783333333333334
+    },
+    {
+      "class": "rial_50000",
+      "images": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0
+    },
+    {
+      "class": "rial_100000",
+      "images": 5,
+      "precision": 1.0,
+      "recall": 0.6,
+      "ap50": 0.595
+    },
+    {
+      "class": "iran_cheque_500000",
+      "images": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "ap50": 0.995
+    },
+    {
+      "class": "usd_1",
+      "images": 11,
+      "precision": 1.0,
+      "recall": 0.8181818181818182,
+      "ap50": 0.8150000000000001
+    },
+    {
+      "class": "usd_5",
+      "images": 9,
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "ap50": 0.73375
+    },
+    {
+      "class": "usd_10",
+      "images": 8,
+      "precision": 1.0,
+      "recall": 0.875,
+      "ap50": 0.875
+    },
+    {
+      "class": "usd_20",
+      "images": 9,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "ap50": 0.665
+    },
+    {
+      "class": "usd_50",
+      "images": 6,
+      "precision": 0.75,
+      "recall": 1.0,
+      "ap50": 0.9478571428571427
+    },
+    {
+      "class": "usd_100",
+      "images": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "ap50": 0.995
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "images": 20,
+      "precision": 1.0,
+      "recall": 1.0,
+      "ap50": 0.995
+    }
+  ],
+  "weights": "/Users/moammadsaeedi/Desktop/dollar/runs/multicurrency_release/weights/best.pt",
+  "initial_model": "runs/multicurrency_final/weights/best.pt",
+  "epochs_requested": 16,
+  "training_seconds": 1505,
+  "test_metrics": {
+    "metrics/precision(B)": 0.898765584842591,
+    "metrics/recall(B)": 0.7581641972415986,
+    "metrics/mAP50(B)": 0.8481992403465353,
+    "metrics/mAP50-95(B)": 0.7431719274633601,
+    "fitness": 0.7431719274633601
+  },
+  "test_per_class": [
+    {
+      "class": "rial_500",
+      "ap50": 0.9125000000000002,
+      "ap50_95": 0.7965000000000002
+    },
+    {
+      "class": "rial_1000",
+      "ap50": 0.995,
+      "ap50_95": 0.8955
+    },
+    {
+      "class": "rial_2000",
+      "ap50": 0.995,
+      "ap50_95": 0.8071666666666667
+    },
+    {
+      "class": "rial_5000",
+      "ap50": 0.995,
+      "ap50_95": 0.8955
+    },
+    {
+      "class": "rial_10000",
+      "ap50": 0.995,
+      "ap50_95": 0.8295000000000001
+    },
+    {
+      "class": "rial_20000",
+      "ap50": 0.731,
+      "ap50_95": 0.4962
+    },
+    {
+      "class": "rial_50000",
+      "ap50": 0.2909782608695651,
+      "ap50_95": 0.22408695652173902
+    },
+    {
+      "class": "rial_100000",
+      "ap50": 0.3759178743961351,
+      "ap50_95": 0.36938164251207717
+    },
+    {
+      "class": "iran_cheque_500000",
+      "ap50": 0.995,
+      "ap50_95": 0.945
+    },
+    {
+      "class": "usd_1",
+      "ap50": 0.7968487835917839,
+      "ap50_95": 0.5621015546867045
+    },
+    {
+      "class": "usd_5",
+      "ap50": 0.933899261480371,
+      "ap50_95": 0.8541519565005625
+    },
+    {
+      "class": "usd_10",
+      "ap50": 0.856965601965602,
+      "ap50_95": 0.7696791154791155
+    },
+    {
+      "class": "usd_20",
+      "ap50": 0.9130780632411067,
+      "ap50_95": 0.8559268187761895
+    },
+    {
+      "class": "usd_50",
+      "ap50": 0.795,
+      "ap50_95": 0.7243678929765887
+    },
+    {
+      "class": "usd_100",
+      "ap50": 0.995,
+      "ap50_95": 0.9065882352941177
+    },
+    {
+      "class": "iran_cheque_1000000",
+      "ap50": 0.995,
+      "ap50_95": 0.9591000000000001
+    }
+  ],
+  "classes": {
+    "0": "rial_500",
+    "1": "rial_1000",
+    "2": "rial_2000",
+    "3": "rial_5000",
+    "4": "rial_10000",
+    "5": "rial_20000",
+    "6": "rial_50000",
+    "7": "rial_100000",
+    "8": "iran_cheque_500000",
+    "9": "usd_1",
+    "10": "usd_5",
+    "11": "usd_10",
+    "12": "usd_20",
+    "13": "usd_50",
+    "14": "usd_100",
+    "15": "iran_cheque_1000000"
+  },
+  "limitations": [
+    "Iranian boxes combine visually reviewed SIFT proposals and manual coarse boxes.",
+    "Small Iranian reference set and limited designs; no claim of webcam accuracy.",
+    "USD trains on VOC and HF photos. HF validation/test are from the same dataset family, and near duplicates may remain.",
+    "1,000,000-rial validation and test scenes are synthetic and share a source scan; no independent webcam accuracy estimate.",
+    "No counterfeit detection or currency conversion."
+  ],
+  "source_counts": {
+    "train": 1525,
+    "val": 115,
+    "test": 172,
+    "hf_additional_train": 336,
+    "hf_additional_val": 15
+  }
+}
