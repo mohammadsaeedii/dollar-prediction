@@ -21,15 +21,13 @@ htmlcov/
 *.part
 artifacts/
 
-# Model checkpoints and training output: keep only the evaluated release.
+# Model checkpoints and training output. The release asset is rebuilt from
+# small versioned parts by scripts/restore_release_assets.py.
 *.pt
 /runs/*
 !/runs/multicurrency_release/
 /runs/multicurrency_release/*
 !/runs/multicurrency_release/model_card.json
-!/runs/multicurrency_release/weights/
-/runs/multicurrency_release/weights/*
-!/runs/multicurrency_release/weights/best.pt
 
 # Generated/third-party datasets. Keep only the small runtime assets and
 # provenance needed by a fresh clone. Catalogue scans are fetched separately.
@@ -47,7 +45,6 @@ artifacts/
 !/data/multicurrency/million_source.json
 !/data/public_banknotes/
 /data/public_banknotes/*
-!/data/public_banknotes/appearance.npz
 !/data/public_banknotes/references/
 /data/public_banknotes/references/*
 !/data/public_banknotes/references/manifest.json

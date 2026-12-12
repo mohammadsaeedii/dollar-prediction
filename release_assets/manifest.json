@@ -1,0 +1,10 @@
+{
+  "best_pt": {
+    "sha256": "afa21fc9ca2299f24c30bb3672be77d5d6ada99c38873c8326fc7db0a34f7724",
+    "parts": 14
+  },
+  "appearance_npz": {
+    "sha256": "897d1eeee1845bae7ab364bc42efa6191e4c73af8b1d4f122c9c97390cfb95b9",
+    "parts": 7
+  }
+}
